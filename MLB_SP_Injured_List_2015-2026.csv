@@ -1,0 +1,1413 @@
+﻿Year,Player,Team,Injury Type,IL Stints,Major IL Stints,Minor IL Stints,Days Missed,IL Type
+2015,"Darvish, Yu",Rangers,Elbow Tommy John,1,1,0,182,60-Day IL
+2015,"Harrison, Matt",Rangers / Phillies,Back; Back,2,2,0,165,15-Day IL -> 60-Day IL; 60-Day IL
+2015,"Pérez, Martín",Rangers,Elbow,1,1,0,128,60-Day IL
+2015,"Tepesch, Nick",Rangers,Ulnar Nerve,1,1,0,182,15-Day IL -> 60-Day IL
+2015,"Lee, Cliff",Phillies,Arm,1,1,0,182,60-Day IL
+2015,"Billingsley, Chad",Phillies,Elbow; Elbow; Hip,3,1,2,162,15-Day IL; 15-Day IL; 15-Day IL -> 60-Day IL
+2015,"Harang, Aaron",Phillies,Foot,1,0,1,27,15-Day IL
+2015,"Wainwright, Adam",Cardinals,Achilles,1,1,0,157,15-Day IL -> 60-Day IL
+2015,"Lynn, Lance",Cardinals,Arm,1,0,1,17,15-Day IL
+2015,"Martinez, Carlos",Cardinals,Shoulder,1,1,0,5,60-Day IL
+2015,"Cain, Matt",Giants,Arm; Elbow,2,0,2,105,15-Day IL; 15-Day IL
+2015,"Hudson, Tim",Giants,Shoulder; Shoulder,2,0,2,59,15-Day IL; 15-Day IL
+2015,"Leake, Mike",Giants,Hamstring,1,0,1,19,15-Day IL
+2015,"Verlander, Justin",Tigers,Arm,1,0,1,76,15-Day IL
+2015,"Sánchez, Aníbal",Tigers,Shoulder,1,0,1,46,15-Day IL
+2015,"Wilson, C.J.",Angels,Elbow,1,1,0,68,15-Day IL -> 60-Day IL
+2015,"Weaver, Jered",Angels,Hip,1,0,1,49,15-Day IL
+2015,"Skaggs, Tyler",Angels,Elbow Tommy John,1,1,0,182,15-Day IL -> 60-Day IL
+2015,"Richards, Garrett",Angels,Knee,1,0,1,23,15-Day IL
+2015,"McCarthy, Brandon",Dodgers,Elbow Tommy John,1,1,0,162,15-Day IL -> 60-Day IL
+2015,"Arroyo, Bronson",Dodgers / Diamondbacks,Elbow Tommy John; Elbow Tommy John,1,1,0,182,60-Day IL; 60-Day IL
+2015,"Nolasco, Ricky",Twins,Elbow; Ankle,2,1,1,139,15-Day IL; 15-Day IL -> 60-Day IL
+2015,"Milone, Tommy",Twins,Elbow,1,0,1,15,15-Day IL
+2015,"Bailey, Homer",Reds,Elbow Tommy John; Elbow,2,1,1,174,15-Day IL; 15-Day IL -> 60-Day IL
+2015,"Moscot, Jon",Reds,Shoulder,1,1,0,111,15-Day IL -> 60-Day IL
+2015,"Tanaka, Masahiro",Yankees,Arm,1,0,1,40,15-Day IL
+2015,"Sabathia, CC",Yankees,Knee,1,0,1,16,15-Day IL
+2015,"Nova, Ivan",Yankees,Elbow Tommy John,1,1,0,89,15-Day IL -> 60-Day IL
+2015,"Pineda, Michael",Yankees,Arm,1,0,1,27,15-Day IL
+2015,"Vargas, Jason",Royals,Elbow; Elbow Tommy John; Arm,3,1,2,137,15-Day IL; 15-Day IL; 60-Day IL
+2015,"Medlen, Kris",Royals,Elbow Tommy John,1,1,0,135,60-Day IL
+2015,"Ventura, Yordano",Royals,Ulnar Nerve,1,0,1,62,15-Day IL
+2015,"Buchholz, Clay",Red Sox,Arm,1,1,0,86,15-Day IL -> 60-Day IL
+2015,"Porcello, Rick",Red Sox,Arm,1,0,1,27,15-Day IL
+2015,"Minor, Mike",Braves,Shoulder,1,1,0,182,15-Day IL -> 60-Day IL
+2015,"Pérez, Williams",Braves,Foot,1,0,1,34,15-Day IL
+2015,"Foltynewicz, Mike",Braves,Illness,1,0,1,16,15-Day IL
+2015,"Alvarez III, Henderson",Marlins,Shoulder; Shoulder,2,1,1,169,15-Day IL; 15-Day IL -> 60-Day IL
+2015,"Latos, Mat",Marlins,Knee,1,0,1,22,15-Day IL
+2015,"Fernández, José",Marlins,Elbow Tommy John; Arm,2,1,1,132,60-Day IL; 15-Day IL
+2015,"Flores, Kendry",Marlins,Shoulder,1,0,1,44,15-Day IL
+2015,"Cobb, Alex",Rays,Arm,1,1,0,182,15-Day IL -> 60-Day IL
+2015,"Garvin, Grayson",Rays,Shoulder,1,1,0,40,60-Day IL
+2015,"Odorizzi, Jake",Rays,Oblique,1,0,1,35,15-Day IL
+2015,"Morton, Charlie",Pirates,Hip,1,0,1,50,15-Day IL
+2015,"Burnett, A.J.",Pirates,Elbow,1,0,1,42,15-Day IL
+2015,"Feldman, Scott",Astros,Knee; Knee,2,1,1,73,15-Day IL; 60-Day IL
+2015,"Iwakuma, Hisashi",Mariners,Arm,1,0,1,74,15-Day IL
+2015,"Paxton, James",Mariners,Finger,1,0,1,107,15-Day IL
+2015,"Strasburg, Stephen",Nationals,Neck; Oblique,2,0,2,58,15-Day IL; 15-Day IL
+2015,"Corbin, Patrick",Diamondbacks,Elbow Tommy John,1,1,0,99,15-Day IL -> 60-Day IL
+2015,"Kendrick, Kyle",Rockies,Shoulder,1,0,1,31,15-Day IL
+2015,"Anderson, Tyler",Rockies,Elbow,1,1,0,87,60-Day IL
+2015,"Bettis, Chad",Rockies,Shoulder,1,0,1,36,15-Day IL
+2015,"Garza, Matt",Brewers,Shoulder,1,0,1,18,15-Day IL
+2015,"Wada, Tsuyoshi",Cubs,Groin,1,0,1,52,15-Day IL
+2015,"Johnson, Josh",Padres,Elbow,1,1,0,182,15-Day IL -> 60-Day IL
+2015,"Gonzalez, Miguel",Orioles,Groin; Shoulder,2,0,2,44,15-Day IL; 15-Day IL
+2015,"Gausman, Kevin",Orioles,Shoulder,1,0,1,45,15-Day IL
+2015,"Bundy, Dylan",Orioles,Shoulder,1,1,0,11,60-Day IL
+2015,"Parker, Jarrod",Athletics,Elbow Tommy John,1,1,0,182,15-Day IL -> 60-Day IL
+2015,"Stroman, Marcus",Blue Jays,Knee,1,1,0,159,60-Day IL
+2015,"Sanchez, Aaron",Blue Jays,Back,1,0,1,49,15-Day IL
+2015,"Wheeler, Zack",Mets,Elbow Tommy John,1,0,1,182,15-Day IL
+2015,"Sale, Chris",White Sox,Foot,1,0,1,16,15-Day IL
+2015,"Anderson, Cody",Indians,Oblique,1,0,1,18,15-Day IL
+2016,"Anderson, Brett",Dodgers,Back; Finger,2,1,1,164,60-Day IL; 15-Day IL
+2016,"Kershaw, Clayton",Dodgers,Back,1,1,0,74,60-Day IL
+2016,"McCarthy, Brandon",Dodgers,Elbow Tommy John; Hip,2,1,1,133,60-Day IL; 15-Day IL
+2016,"Ryu, Hyun-Jin",Dodgers,Shoulder; Elbow,2,2,0,170,60-Day IL; 60-Day IL
+2016,"Kazmir, Scott",Dodgers,Back,1,0,1,32,15-Day IL
+2016,"Beachy, Brandon",Dodgers,Elbow,1,0,1,168,15-Day IL
+2016,"Wood, Alex",Dodgers,Arm,1,1,0,112,10-Day IL -> 60-Day IL
+2016,"Wilson, C.J.",Angels,Shoulder,1,1,0,182,60-Day IL
+2016,"Richards, Garrett",Angels,Elbow,1,1,0,149,60-Day IL
+2016,"Heaney, Andrew",Angels,Abdominal,1,1,0,179,60-Day IL
+2016,"Skaggs, Tyler",Angels,Elbow,1,0,1,114,15-Day IL
+2016,"Shoemaker, Matt",Angels,Face,1,1,0,27,60-Day IL
+2016,"Harrison, Matt",Phillies,Back,1,1,0,182,60-Day IL
+2016,"Morton, Charlie",Phillies,Hamstring,1,1,0,161,60-Day IL
+2016,"Eflin, Zach",Phillies,Knee,1,1,0,86,60-Day IL
+2016,"Nola, Aaron",Phillies,Elbow,1,1,0,60,60-Day IL
+2016,"Vargas, Jason",Royals,Elbow Tommy John,1,1,0,167,60-Day IL
+2016,"Medlen, Kris",Royals,Shoulder,1,1,0,143,60-Day IL
+2016,"Minor, Mike",Royals,Shoulder,1,1,0,182,60-Day IL
+2016,"Bailey, Homer",Reds,Elbow Tommy John,1,0,1,116,15-Day IL
+2016,"Simon, Alfredo",Reds,Shoulder,1,1,0,74,60-Day IL
+2016,"Lorenzen, Michael",Reds,Elbow,1,1,0,80,60-Day IL
+2016,"Adleman, Tim",Reds,Oblique,1,0,1,74,15-Day IL
+2016,"DeSclafani, Anthony",Reds,Oblique,1,1,0,68,60-Day IL
+2016,"Moscot, Jon",Reds,Ribs; Shoulder,2,0,2,38,15-Day IL; 15-Day IL
+2016,"Lamb, John",Reds,Back,1,0,1,30,15-Day IL
+2016,"Ross, Tyson",Padres,Shoulder,1,1,0,176,60-Day IL
+2016,"Vargas, Cesar",Padres,Elbow,1,1,0,126,60-Day IL
+2016,"Johnson, Erik",Padres,Elbow,1,1,0,95,60-Day IL
+2016,"Greinke, Zack",Diamondbacks,Oblique,1,0,1,41,15-Day IL
+2016,"De La Rosa, Rubby",Diamondbacks,Elbow,1,1,0,106,60-Day IL
+2016,"Hernandez, Felix",Mariners,Calf,1,0,1,53,15-Day IL
+2016,"Miley, Wade",Mariners,Shoulder,1,0,1,16,10-Day IL
+2016,"Sampson, Adrian",Mariners,Arm,1,1,0,100,60-Day IL
+2016,"Karns, Nate",Mariners,Back,1,1,0,64,60-Day IL
+2016,"Walker, Taijuan",Mariners,Foot,1,0,1,31,15-Day IL
+2016,"Paxton, James",Mariners,Elbow,1,0,1,17,15-Day IL
+2016,"Lynn, Lance",Cardinals,Elbow Tommy John,1,1,0,182,60-Day IL
+2016,"Leake, Mike",Cardinals,Shin,1,0,1,16,15-Day IL
+2016,"Wacha, Michael",Cardinals,Shoulder,1,0,1,36,15-Day IL
+2016,"Darvish, Yu",Rangers,Elbow Tommy John; Shoulder,2,0,2,89,15-Day IL; 15-Day IL
+2016,"Lewis, Colby",Rangers,Arm,1,1,0,80,60-Day IL
+2016,"Alvarez III, Henderson",Athletics,Shoulder,1,1,0,182,60-Day IL
+2016,"Doubront, Felix",Athletics,Elbow,1,1,0,181,60-Day IL
+2016,"Parker, Jarrod",Athletics,Elbow,1,1,0,182,60-Day IL
+2016,"Bassitt, Chris",Athletics,Elbow,1,1,0,156,60-Day IL
+2016,"Gray, Sonny",Athletics,Back; Arm,2,0,2,65,15-Day IL; 15-Day IL
+2016,"Triggs, Andrew",Athletics,Shin,1,0,1,15,15-Day IL
+2016,"Manaea, Sean",Athletics,Arm,1,0,1,15,15-Day IL
+2016,"Cain, Matt",Giants,Hamstring; Hamstring; Back,3,0,3,66,15-Day IL; 15-Day IL; 15-Day IL
+2016,"Zimmermann, Jordan",Tigers,Neck; Arm,2,0,2,66,15-Day IL; 15-Day IL
+2016,"Garza, Matt",Brewers,Arm,1,1,0,70,60-Day IL
+2016,"Sabathia, CC",Yankees,Groin,1,0,1,14,15-Day IL
+2016,"Eovaldi, Nathan",Yankees,Elbow,1,1,0,52,60-Day IL
+2016,"Severino, Luis",Yankees,Arm,1,0,1,16,15-Day IL
+2016,"Gallardo, Yovani",Orioles,Shoulder,1,0,1,56,15-Day IL
+2016,"Tillman, Chris",Orioles,Shoulder,1,0,1,20,15-Day IL
+2016,"Gausman, Kevin",Orioles,Shoulder,1,0,1,22,15-Day IL
+2016,"Lee, Chris",Orioles,Shoulder,1,1,0,17,60-Day IL
+2016,"Cobb, Alex",Rays,Elbow Tommy John,1,1,0,148,60-Day IL
+2016,"Chen, Wei-Yin",Marlins,Elbow,1,0,1,60,15-Day IL
+2016,"Rea, Colin",Marlins,Elbow,1,0,1,63,15-Day IL
+2016,"Jackson, Edwin",Marlins,Arm,1,0,1,31,15-Day IL
+2016,"Harvey, Matt",Mets,Shoulder,1,1,0,89,60-Day IL
+2016,"Wheeler, Zack",Mets,Elbow Tommy John,1,1,0,182,60-Day IL
+2016,"deGrom, Jacob",Mets,Elbow,1,1,0,11,60-Day IL
+2016,"Lackey, John",Cubs,Shoulder,1,0,1,20,15-Day IL
+2016,"Cahill, Trevor",Cubs,Knee,1,0,1,38,15-Day IL
+2016,"Strasburg, Stephen",Nationals,Back; Elbow,2,0,2,34,15-Day IL; 15-Day IL
+2016,"Santana, Ervin",Twins,Back,1,0,1,10,15-Day IL
+2016,"Milone, Tommy",Twins,Biceps,1,0,1,28,15-Day IL
+2016,"Gibson, Kyle",Twins,Shoulder,1,0,1,45,15-Day IL
+2016,"Estrada, Marco",Blue Jays,Back; Back,2,0,2,25,15-Day IL; 15-Day IL
+2016,"Vogelsong, Ryan",Pirates,Face,1,1,0,72,60-Day IL
+2016,"Cole, Gerrit",Pirates,Arm; Elbow; Elbow,3,1,2,72,15-Day IL; 15-Day IL; 60-Day IL
+2016,"Glasnow, Tyler",Pirates,Shoulder,1,0,1,35,15-Day IL
+2016,"Taillon, Jameson",Pirates,Shoulder,1,0,1,19,15-Day IL
+2016,"Teherán, Julio",Braves,Arm,1,0,1,19,15-Day IL
+2016,"Pérez, Williams",Braves,Shoulder,1,1,0,86,60-Day IL
+2016,"Gant, John",Braves,Oblique,1,0,1,54,15-Day IL
+2016,"Foltynewicz, Mike",Braves,Elbow,1,0,1,26,15-Day IL
+2016,"Blair, Aaron",Braves,Knee,1,0,1,20,15-Day IL
+2016,"McCullers, Lance",Astros,Shoulder; Elbow,2,0,2,102,15-Day IL; 15-Day IL
+2016,"Rodriguez, Eduardo",Red Sox,Knee,1,0,1,57,15-Day IL
+2016,"Anderson, Tyler",Rockies,Oblique,1,0,1,36,15-Day IL
+2016,"Gray, Jon",Rockies,Abdominal,1,0,1,19,15-Day IL
+2016,"Rodon, Carlos",White Sox,Wrist,1,0,1,25,15-Day IL
+2016,"Gonzalez, Miguel",White Sox,Groin,1,0,1,24,15-Day IL
+2016,"Salazar, Danny",Indians,Elbow,1,0,1,16,15-Day IL
+2017,"Hernandez, Felix",Mariners,Shoulder; Biceps,2,0,2,98,10-Day IL; 10-Day IL
+2017,"Iwakuma, Hisashi",Mariners,Shoulder,1,1,0,144,60-Day IL
+2017,"Paxton, James",Mariners,Arm; Pectoral,2,0,2,63,10-Day IL; 10-Day IL
+2017,"Kazmir, Scott",Dodgers,Hip,1,1,0,182,60-Day IL
+2017,"Kershaw, Clayton",Dodgers,Back,1,0,1,39,10-Day IL
+2017,"McCarthy, Brandon",Dodgers,Shoulder; Knee; Finger,3,1,2,80,10-Day IL; 10-Day IL; 60-Day IL
+2017,"Ryu, Hyun-Jin",Dodgers,Hip; Foot,2,0,2,30,10-Day IL; 10-Day IL
+2017,"Darvish, Yu",Dodgers,Back,1,0,1,8,10-Day IL
+2017,"Wood, Alex",Dodgers,Shoulder; Shoulder,2,0,2,24,10-Day IL; 10-Day IL
+2017,"Price, David",Red Sox,Elbow; Elbow,2,0,2,105,10-Day IL; 10-Day IL
+2017,"Rodriguez, Eduardo",Red Sox,Knee,1,0,1,45,10-Day IL
+2017,"Johnson, Brian",Red Sox,Shoulder,1,0,1,21,10-Day IL
+2017,"Buchholz, Clay",Phillies,Arm,1,1,0,169,60-Day IL
+2017,"Eflin, Zach",Phillies,Knee; Shoulder,2,1,1,49,10-Day IL; 60-Day IL
+2017,"Eickhoff, Jerad",Phillies,Hand,1,1,0,31,60-Day IL
+2017,"Nola, Aaron",Phillies,Back,1,0,1,30,10-Day IL
+2017,"Bumgarner, Madison",Giants,Shoulder; Shoulder,2,2,0,172,60-Day IL; 60-Day IL
+2017,"Cueto, Johnny",Giants,Finger,1,0,1,48,10-Day IL
+2017,"Bailey, Homer",Reds,Elbow,1,1,0,83,60-Day IL
+2017,"Feldman, Scott",Reds,Knee; Knee,2,1,1,69,10-Day IL; 60-Day IL
+2017,"DeSclafani, Anthony",Reds,Elbow,1,1,0,182,60-Day IL
+2017,"Finnegan, Brandon",Reds,Arm; Shoulder,2,2,0,166,60-Day IL; 60-Day IL
+2017,"Arroyo, Bronson",Reds,Shoulder,1,1,0,104,60-Day IL
+2017,"Davis, Rookie",Reds,Arm,1,0,1,14,10-Day IL
+2017,"Hamels, Cole",Rangers,Oblique,1,0,1,56,10-Day IL
+2017,"Ross, Tyson",Rangers,Ribs; Finger,2,1,1,94,60-Day IL; 10-Day IL
+2017,"Gonzalez, Chi Chi",Rangers,Elbow,1,1,0,182,60-Day IL
+2017,"Pérez, Martín",Rangers,Thumb,1,0,1,8,10-Day IL
+2017,"Richards, Garrett",Angels,Biceps,1,1,0,152,60-Day IL
+2017,"Shoemaker, Matt",Angels,Arm,1,1,0,106,60-Day IL
+2017,"Heaney, Andrew",Angels,Elbow,1,1,0,138,60-Day IL
+2017,"Skaggs, Tyler",Angels,Oblique,1,1,0,98,60-Day IL
+2017,"Meyer, Alex",Angels,Back; Shoulder,2,1,1,76,10-Day IL; 60-Day IL
+2017,"Ramírez, J.C.",Angels,Elbow,1,1,0,41,60-Day IL
+2017,"Sabathia, CC",Yankees,Hamstring; Knee,2,0,2,28,10-Day IL; 10-Day IL
+2017,"Pineda, Michael",Yankees,Elbow,1,0,1,77,10-Day IL
+2017,"Tanaka, Masahiro",Yankees,Shoulder,1,0,1,10,10-Day IL
+2017,"Cessa, Luis",Yankees,Ribs,1,1,0,47,60-Day IL
+2017,"Shields, James",White Sox,Arm,1,0,1,57,10-Day IL
+2017,"Gonzalez, Miguel",White Sox,Shoulder,1,0,1,26,10-Day IL
+2017,"Rodon, Carlos",White Sox,Biceps; Shoulder,2,1,1,90,60-Day IL; 10-Day IL
+2017,"Wainwright, Adam",Cardinals,Back; Elbow,2,0,2,45,10-Day IL; 10-Day IL
+2017,"Gant, John",Cardinals,Groin,1,0,1,44,10-Day IL
+2017,"Keuchel, Dallas",Astros,Neck; Neck,2,0,2,57,10-Day IL; 10-Day IL
+2017,"Morton, Charlie",Astros,Arm,1,0,1,40,10-Day IL
+2017,"McCullers, Lance",Astros,Back; Back,2,0,2,49,10-Day IL; 10-Day IL
+2017,"Musgrove, Joe",Astros,Shoulder,1,0,1,13,10-Day IL
+2017,"Lester, Jon",Cubs,Shoulder,1,0,1,15,10-Day IL
+2017,"Anderson, Brett",Cubs,Back,1,1,0,80,60-Day IL
+2017,"Lackey, John",Cubs,Foot,1,0,1,12,10-Day IL
+2017,"Hendricks, Kyle",Cubs,Hand,1,0,1,46,10-Day IL
+2017,"Friedrich, Christian",Padres,Arm,1,1,0,182,60-Day IL
+2017,"Weaver, Jered",Padres,Hip,1,1,0,88,60-Day IL
+2017,"Cahill, Trevor",Padres / Royals,Back; Shoulder; Shoulder,3,0,3,80,10-Day IL; 10-Day IL; 10-Day IL
+2017,"Rea, Colin",Padres,Elbow,1,1,0,182,60-Day IL
+2017,"Harvey, Matt",Mets,Shoulder,1,0,1,78,10-Day IL
+2017,"Milone, Tommy",Mets,Knee,1,1,0,87,60-Day IL
+2017,"Syndergaard, Noah",Mets,Back,1,1,0,145,60-Day IL
+2017,"Wheeler, Zack",Mets,Biceps; Elbow,2,1,1,79,10-Day IL; 60-Day IL
+2017,"Lugo, Seth",Mets,Arm; Shoulder,2,1,1,82,60-Day IL; 10-Day IL
+2017,"Happ, J.A.",Blue Jays,Elbow,1,0,1,42,10-Day IL
+2017,"Sanchez, Aaron",Blue Jays,Finger; Finger; Finger; Finger,4,1,3,147,10-Day IL; 10-Day IL; 10-Day IL; 60-Day IL
+2017,"Sparkman, Glenn",Blue Jays,Thumb,1,1,0,89,60-Day IL
+2017,"Eovaldi, Nathan",Rays,Elbow,1,1,0,182,60-Day IL
+2017,"Odorizzi, Jake",Rays,Hamstring; Back,2,0,2,30,10-Day IL; 10-Day IL
+2017,"Cobb, Alex",Rays,Toe,1,0,1,16,10-Day IL
+2017,"Chen, Wei-Yin",Marlins,Arm,1,0,1,122,10-Day IL
+2017,"Kluber, Corey",Indians,Back,1,0,1,29,10-Day IL
+2017,"Salazar, Danny",Indians,Shoulder; Elbow,2,0,2,60,10-Day IL; 10-Day IL
+2017,"Anderson, Cody",Indians,Elbow Tommy John,1,1,0,182,60-Day IL
+2017,"Strasburg, Stephen",Nationals,Elbow,1,0,1,23,10-Day IL
+2017,"Scherzer, Max",Nationals,Neck,1,0,1,10,10-Day IL
+2017,"Fedde, Erick",Nationals,Arm,1,1,0,27,60-Day IL
+2017,"Garza, Matt",Brewers,Groin; Pectoral; Leg,3,0,3,37,10-Day IL; 10-Day IL; 10-Day IL
+2017,"Woodruff, Brandon",Brewers,Hamstring,1,0,1,41,10-Day IL
+2017,"Tillman, Chris",Orioles,Shoulder,1,0,1,35,10-Day IL
+2017,"Miley, Wade",Orioles,Illness,1,0,1,7,10-Day IL
+2017,"Colon, Bartolo",Braves,Oblique,1,0,1,22,10-Day IL
+2017,"Gray, Sonny",Athletics,Arm,1,0,1,29,10-Day IL
+2017,"Bassitt, Chris",Athletics,Elbow Tommy John,1,1,0,114,60-Day IL
+2017,"Triggs, Andrew",Athletics,Hip,1,1,0,113,60-Day IL
+2017,"Mengden, Daniel",Athletics,Foot,1,0,1,48,10-Day IL
+2017,"Cotton, Jharel",Athletics,Thumb,1,0,1,24,10-Day IL
+2017,"Manaea, Sean",Athletics,Shoulder,1,0,1,18,10-Day IL
+2017,"Sánchez, Aníbal",Tigers,Hamstring,1,0,1,14,10-Day IL
+2017,"Duffy, Danny",Royals,Elbow,1,0,1,22,10-Day IL
+2017,"Karns, Nate",Royals,Elbow,1,1,0,130,60-Day IL
+2017,"Bettis, Chad",Rockies,Illness,1,1,0,125,60-Day IL
+2017,"Anderson, Tyler",Rockies,Knee; Knee,2,1,1,94,10-Day IL; 60-Day IL
+2017,"Gray, Jon",Rockies,Toe,1,0,1,77,10-Day IL
+2017,"Freeland, Kyle",Rockies,Groin,1,0,1,10,10-Day IL
+2017,"Walker, Taijuan",Diamondbacks,Finger,1,0,1,24,10-Day IL
+2017,"De La Rosa, Rubby",Diamondbacks,Shoulder,1,0,1,20,10-Day IL
+2017,"Ray, Robbie",Diamondbacks,Concussion,1,0,1,26,10-Day IL
+2017,"Taillon, Jameson",Pirates,Groin,1,0,1,39,10-Day IL
+2017,"LeBlanc, Wade",Pirates,Quad,1,0,1,14,10-Day IL
+2018,"Samardzija, Jeff",Giants,Pectoral; Shoulder; Shoulder,3,1,2,138,10-Day IL; 10-Day IL; 60-Day IL
+2018,"Cueto, Johnny",Giants,Ankle; Elbow; Elbow Tommy John,3,2,1,130,10-Day IL; 60-Day IL; 60-Day IL
+2018,"Bumgarner, Madison",Giants,Finger; Finger,2,2,0,136,60-Day IL; 60-Day IL
+2018,"Rodriguez, Dereck",Giants,Hamstring,1,0,1,7,10-Day IL
+2018,"Wainwright, Adam",Cardinals,Hamstring; Elbow; Elbow,3,1,2,147,10-Day IL; 10-Day IL; 60-Day IL
+2018,"Martinez, Carlos",Cardinals,Arm; Oblique; Shoulder,3,0,3,56,10-Day IL; 10-Day IL; 10-Day IL
+2018,"Wacha, Michael",Cardinals,Oblique,1,1,0,102,60-Day IL
+2018,"Mayers, Mike",Cardinals,Shoulder,1,0,1,16,10-Day IL
+2018,"Darvish, Yu",Cubs,Illness; Arm,2,1,1,136,10-Day IL; 60-Day IL
+2018,"Santana, Ervin",Twins,Finger; Finger,2,2,0,161,60-Day IL; 60-Day IL
+2018,"Pineda, Michael",Twins,Elbow Tommy John,1,1,0,186,60-Day IL
+2018,"Kershaw, Clayton",Dodgers,Biceps; Back,2,0,2,47,10-Day IL; 10-Day IL
+2018,"Ryu, Hyun-Jin",Dodgers,Groin,1,1,0,104,60-Day IL
+2018,"Urias, Julio",Dodgers,Shoulder,1,1,0,149,60-Day IL
+2018,"Wood, Alex",Dodgers,Arm,1,0,1,10,10-Day IL
+2018,"Buehler, Walker",Dodgers,Shoulder; Shoulder,2,0,2,30,10-Day IL; 10-Day IL
+2018,"Richards, Garrett",Angels,Hamstring; Elbow,2,1,1,101,10-Day IL; 60-Day IL
+2018,"Shoemaker, Matt",Angels,Arm,1,1,0,153,60-Day IL
+2018,"Ramírez, J.C.",Angels,Elbow,1,1,0,176,60-Day IL
+2018,"Meyer, Alex",Angels,Shoulder,1,1,0,186,60-Day IL
+2018,"Skaggs, Tyler",Angels,Oblique; Oblique; Oblique,3,0,3,52,10-Day IL; 10-Day IL; 10-Day IL
+2018,"Lamb, John",Angels,Shoulder,1,1,0,96,60-Day IL
+2018,"Heaney, Andrew",Angels,Elbow,1,0,1,15,10-Day IL
+2018,"Bailey, Homer",Reds,Knee,1,0,1,52,10-Day IL
+2018,"Davis, Rookie",Reds,Hip,1,1,0,151,60-Day IL
+2018,"Lorenzen, Michael",Reds,Shoulder,1,0,1,55,10-Day IL
+2018,"DeSclafani, Anthony",Reds,Oblique,1,1,0,68,60-Day IL
+2018,"Finnegan, Brandon",Reds,Biceps,1,0,1,16,10-Day IL
+2018,"Salazar, Danny",Indians,Shoulder,1,1,0,186,60-Day IL
+2018,"Bauer, Trevor",Indians,Leg,1,0,1,38,10-Day IL
+2018,"Anderson, Cody",Indians,Elbow Tommy John,1,1,0,186,60-Day IL
+2018,"McCarthy, Brandon",Braves,Knee,1,0,1,95,10-Day IL
+2018,"Teherán, Julio",Braves,Thumb,1,0,1,11,10-Day IL
+2018,"Soroka, Michael",Braves,Shoulder; Shoulder,2,1,1,128,10-Day IL; 60-Day IL
+2018,"Sánchez, Aníbal",Braves,Hamstring,1,0,1,41,10-Day IL
+2018,"Gohara, Luiz",Braves,Ankle; Shoulder,2,1,1,47,10-Day IL; 60-Day IL
+2018,"Fried, Max",Braves,Finger; Groin,2,0,2,41,10-Day IL; 10-Day IL
+2018,"Foltynewicz, Mike",Braves,Arm,1,0,1,9,10-Day IL
+2018,"Tanaka, Masahiro",Yankees,Hamstring,1,0,1,31,10-Day IL
+2018,"Sabathia, CC",Yankees,Hip; Knee,2,0,2,23,10-Day IL; 10-Day IL
+2018,"Happ, J.A.",Yankees,Illness,1,0,1,7,10-Day IL
+2018,"Montgomery, Jordan",Yankees,Elbow,1,1,0,150,60-Day IL
+2018,"Cessa, Luis",Yankees,Oblique,1,0,1,63,10-Day IL
+2018,"Walker, Taijuan",Diamondbacks,Arm,1,1,0,169,60-Day IL
+2018,"Ray, Robbie",Diamondbacks,Oblique,1,0,1,58,10-Day IL
+2018,"Buchholz, Clay",Diamondbacks,Oblique; Elbow,2,1,1,45,10-Day IL; 60-Day IL
+2018,"Shipley, Braden",Diamondbacks,Elbow,1,0,1,10,10-Day IL
+2018,"Strasburg, Stephen",Nationals,Shoulder; Shoulder,2,0,2,69,10-Day IL; 10-Day IL
+2018,"Fedde, Erick",Nationals,Shoulder,1,1,0,61,60-Day IL
+2018,"Milone, Tommy",Nationals,Shoulder,1,0,1,13,10-Day IL
+2018,"Zimmermann, Jordan",Tigers,Shoulder,1,0,1,39,10-Day IL
+2018,"Fiers, Michael",Tigers,Back,1,0,1,10,10-Day IL
+2018,"Carpenter, Ryan",Tigers,Oblique,1,0,1,55,10-Day IL
+2018,"Pérez, Martín",Rangers,Elbow; Elbow,2,1,1,82,10-Day IL; 60-Day IL
+2018,"Fister, Doug",Rangers,Hip; Knee,2,1,1,128,10-Day IL; 60-Day IL
+2018,"Colon, Bartolo",Rangers,Back,1,0,1,8,10-Day IL
+2018,"Gonzalez, Miguel",White Sox,Undisclosed,1,1,0,161,60-Day IL
+2018,"Rodon, Carlos",White Sox,Shoulder,1,1,0,72,60-Day IL
+2018,"Stroman, Marcus",Blue Jays,Shoulder; Finger,2,0,2,58,10-Day IL; 10-Day IL
+2018,"Estrada, Marco",Blue Jays,Buttocks,1,0,1,17,10-Day IL
+2018,"Sanchez, Aaron",Blue Jays,Finger,1,1,0,63,60-Day IL
+2018,"Vargas, Jason",Mets,Hand; Calf,2,0,2,63,10-Day IL; 10-Day IL
+2018,"Syndergaard, Noah",Mets,Finger; Illness,2,0,2,55,10-Day IL; 10-Day IL
+2018,"deGrom, Jacob",Mets,Elbow,1,0,1,7,10-Day IL
+2018,"Sale, Chris",Red Sox,Shoulder; Shoulder,2,0,2,36,10-Day IL; 10-Day IL
+2018,"Rodriguez, Eduardo",Red Sox,Knee; Ankle,2,0,2,58,10-Day IL; 10-Day IL
+2018,"Johnson, Brian",Red Sox,Hip,1,0,1,7,10-Day IL
+2018,"Anderson, Brett",Athletics,Shoulder; Arm,2,0,2,66,10-Day IL; 10-Day IL
+2018,"Cotton, Jharel",Athletics,Elbow,1,1,0,186,60-Day IL
+2018,"Triggs, Andrew",Athletics,Arm,1,1,0,136,60-Day IL
+2018,"Gossett, Daniel",Athletics,Elbow,1,1,0,118,60-Day IL
+2018,"Cahill, Trevor",Athletics,Elbow; Knee ACL,2,0,2,35,10-Day IL; 10-Day IL
+2018,"Manaea, Sean",Athletics,Shoulder,1,0,1,36,10-Day IL
+2018,"Mengden, Daniel",Athletics,Foot,1,0,1,17,10-Day IL
+2018,"Hernandez, Felix",Mariners,Back,1,0,1,11,10-Day IL
+2018,"Paxton, James",Mariners,Back; Arm,2,0,2,34,10-Day IL; 10-Day IL
+2018,"Gonzales, Marco",Mariners,Neck,1,0,1,15,10-Day IL
+2018,"Chen, Wei-Yin",Marlins,Elbow,1,0,1,30,10-Day IL
+2018,"Straily, Dan",Marlins,Elbow,1,0,1,32,10-Day IL
+2018,"Alcantara, Sandy",Marlins,Arm,1,0,1,34,10-Day IL
+2018,"Rucinski, Drew",Marlins,Groin,1,0,1,32,10-Day IL
+2018,"López, Pablo",Marlins,Shoulder,1,1,0,30,60-Day IL
+2018,"Karns, Nate",Royals,Elbow,1,1,0,186,60-Day IL
+2018,"Duffy, Danny",Royals,Shoulder,1,0,1,10,10-Day IL
+2018,"Archer, Chris",Rays,Abdominal,1,0,1,34,10-Day IL
+2018,"Eovaldi, Nathan",Rays,Elbow,1,1,0,62,60-Day IL
+2018,"Chirinos, Yonny",Rays,Arm,1,0,1,34,10-Day IL
+2018,"Snell, Blake",Rays,Shoulder,1,0,1,15,10-Day IL
+2018,"Tillman, Chris",Orioles,Back,1,0,1,70,10-Day IL
+2018,"Ynoa, Gabriel",Orioles,Shin,1,1,0,186,60-Day IL
+2018,"Bundy, Dylan",Orioles,Ankle,1,0,1,10,10-Day IL
+2018,"Miley, Wade",Brewers,Groin; Oblique,2,1,1,99,10-Day IL; 60-Day IL
+2018,"Davies, Zach",Brewers,Shoulder; Shoulder,2,0,2,104,10-Day IL; 10-Day IL
+2018,"McCullers, Lance",Astros,Elbow,1,0,1,50,10-Day IL
+2018,"Morton, Charlie",Astros,Shoulder,1,0,1,10,10-Day IL
+2018,"Nova, Ivan",Pirates,Finger,1,0,1,13,10-Day IL
+2018,"Musgrove, Joe",Pirates,Shoulder; Finger,2,0,2,60,10-Day IL; 10-Day IL
+2018,"Eickhoff, Jerad",Phillies,Shoulder,1,1,0,158,60-Day IL
+2018,"Lively, Ben",Phillies,Back,1,0,1,13,10-Day IL
+2018,"Eflin, Zach",Phillies,Finger,1,0,1,8,10-Day IL
+2018,"Bettis, Chad",Rockies,Finger,1,0,1,35,10-Day IL
+2018,"Rea, Colin",Padres,Elbow Tommy John,1,1,0,84,60-Day IL
+2018,"Lauer, Eric",Padres,Arm,1,0,1,31,10-Day IL
+2019,"Eovaldi, Nathan",Red Sox,Elbow,1,1,0,91,60-Day IL
+2019,"Price, David",Red Sox,Elbow; Wrist,2,0,2,44,10-Day IL; 10-Day IL
+2019,"Sale, Chris",Red Sox,Elbow,1,1,0,43,60-Day IL
+2019,"Johnson, Brian",Red Sox,Elbow; Undisclosed,2,0,2,106,10-Day IL; 10-Day IL
+2019,"Cueto, Johnny",Giants,Elbow Tommy John,1,1,0,166,60-Day IL
+2019,"Kluber, Corey",Indians,Arm,1,1,0,149,60-Day IL
+2019,"Salazar, Danny",Indians,Shoulder; Groin,2,2,0,183,60-Day IL; 60-Day IL
+2019,"Anderson, Cody",Indians,Elbow,1,1,0,79,60-Day IL
+2019,"Hernandez, Felix",Mariners,Shoulder,1,1,0,104,60-Day IL
+2019,"LeBlanc, Wade",Mariners,Oblique,1,0,1,34,10-Day IL
+2019,"Bautista, Gerson",Mariners,Pectoral,1,1,0,69,60-Day IL
+2019,"Cobb, Alex",Orioles,Groin; Arm; Arm,3,1,2,173,10-Day IL; 10-Day IL; 60-Day IL
+2019,"Karns, Nate",Orioles,Arm; Arm,2,1,1,107,10-Day IL; 60-Day IL
+2019,"Rogers, Josh",Orioles,Elbow,1,1,0,95,60-Day IL
+2019,"Bundy, Dylan",Orioles,Knee,1,0,1,10,10-Day IL
+2019,"Means, John",Orioles,Shoulder; Biceps,2,0,2,24,10-Day IL; 10-Day IL
+2019,"Zimmermann, Jordan",Tigers,Elbow; Back,2,0,2,66,10-Day IL; 10-Day IL
+2019,"Ross, Tyson",Tigers,Elbow,1,1,0,140,60-Day IL
+2019,"Richards, Garrett",Padres,Elbow Tommy John,1,1,0,172,60-Day IL
+2019,"Nix, Jacob",Padres,Elbow,1,1,0,185,60-Day IL
+2019,"Kennedy, Brett",Padres,Arm,1,1,0,185,60-Day IL
+2019,"Stock, Robert",Padres,Biceps,1,1,0,75,60-Day IL
+2019,"Severino, Luis",Yankees,Shoulder,1,1,0,173,60-Day IL
+2019,"Sabathia, CC",Yankees,Heart; Knee; Knee; Knee,4,0,4,52,10-Day IL; 10-Day IL; 10-Day IL; 10-Day IL
+2019,"Paxton, James",Yankees,Knee,1,0,1,25,10-Day IL
+2019,"Montgomery, Jordan",Yankees,Elbow Tommy John,1,1,0,171,60-Day IL
+2019,"Scherzer, Max",Nationals,Back; Back,2,0,2,40,10-Day IL; 10-Day IL
+2019,"Sánchez, Aníbal",Nationals,Hamstring,1,0,1,12,10-Day IL
+2019,"Harvey, Matt",Angels,Back,1,0,1,49,10-Day IL
+2019,"Heaney, Andrew",Angels,Elbow; Shoulder,2,0,2,81,10-Day IL; 10-Day IL
+2019,"Ramírez, J.C.",Angels,Elbow Tommy John,1,1,0,124,60-Day IL
+2019,"Cahill, Trevor",Angels,Elbow,1,0,1,20,10-Day IL
+2019,"Skaggs, Tyler",Angels,Ankle,1,0,1,13,10-Day IL
+2019,"Hamels, Cole",Cubs,Oblique,1,0,1,34,10-Day IL
+2019,"Lester, Jon",Cubs,Hamstring,1,0,1,16,10-Day IL
+2019,"Hendricks, Kyle",Cubs,Shoulder,1,0,1,16,10-Day IL
+2019,"Webster, Allen",Cubs,Arm; Arm,2,1,1,140,10-Day IL; 60-Day IL
+2019,"Arrieta, Jake",Phillies,Elbow,1,1,0,46,60-Day IL
+2019,"Eickhoff, Jerad",Phillies,Biceps; Biceps; Finger,3,2,1,90,10-Day IL; 60-Day IL; 60-Day IL
+2019,"Eflin, Zach",Phillies,Back,1,0,1,10,10-Day IL
+2019,"Wood, Alex",Reds,Back,1,1,0,122,60-Day IL
+2019,"Mahle, Tyler",Reds,Hamstring,1,0,1,31,10-Day IL
+2019,"Estrada, Marco",Athletics,Back,1,1,0,125,60-Day IL
+2019,"Manaea, Sean",Athletics,Shoulder,1,1,0,157,60-Day IL
+2019,"Gossett, Daniel",Athletics,Elbow Tommy John,1,1,0,185,60-Day IL
+2019,"Cotton, Jharel",Athletics,Elbow,1,1,0,123,60-Day IL
+2019,"Bassitt, Chris",Athletics,Shin,1,0,1,18,10-Day IL
+2019,"McCullers, Lance",Astros,Elbow Tommy John,1,1,0,185,60-Day IL
+2019,"Peacock, Brad",Astros,Shoulder; Shoulder,2,0,2,76,10-Day IL; 10-Day IL
+2019,"Sanchez, Aaron",Astros,Pectoral,1,0,1,39,10-Day IL
+2019,"Walker, Taijuan",Diamondbacks,Elbow Tommy John,1,1,0,185,60-Day IL
+2019,"Ray, Robbie",Diamondbacks,Back,1,0,1,9,10-Day IL
+2019,"Duffy, Danny",Royals,Shoulder; Hamstring,2,0,2,57,10-Day IL; 10-Day IL
+2019,"Oaks, Trevor",Royals,Hip,1,1,0,185,60-Day IL
+2019,"Shoemaker, Matt",Blue Jays,Knee ACL,1,1,0,161,60-Day IL
+2019,"Buchholz, Clay",Blue Jays,Arm; Shoulder,2,1,1,123,10-Day IL; 60-Day IL
+2019,"Jackson, Edwin",Blue Jays,Back,1,0,1,26,10-Day IL
+2019,"Kershaw, Clayton",Dodgers,Shoulder,1,0,1,18,10-Day IL
+2019,"Ryu, Hyun-Jin",Dodgers,Groin; Neck,2,0,2,21,10-Day IL; 10-Day IL
+2019,"Martinez, Carlos",Cardinals,Shoulder,1,0,1,50,10-Day IL
+2019,"Wacha, Michael",Cardinals,Knee,1,0,1,10,10-Day IL
+2019,"Mayers, Mike",Cardinals,Arm,1,1,0,98,60-Day IL
+2019,"Wainwright, Adam",Cardinals,Hamstring,1,0,1,9,10-Day IL
+2019,"Anderson, Tyler",Rockies,Knee; Knee,2,1,1,145,10-Day IL; 60-Day IL
+2019,"Bettis, Chad",Rockies,Hip,1,1,0,46,60-Day IL
+2019,"Gray, Jon",Rockies,Foot,1,1,0,39,60-Day IL
+2019,"Márquez, Germán",Rockies,Arm,1,0,1,37,10-Day IL
+2019,"Freeland, Kyle",Rockies,Finger; Groin,2,0,2,38,10-Day IL; 10-Day IL
+2019,"Rodon, Carlos",White Sox,Elbow,1,1,0,150,60-Day IL
+2019,"Giolito, Lucas",White Sox,Hamstring; Arm,2,0,2,29,10-Day IL; 10-Day IL
+2019,"Gausman, Kevin",Braves,Shoulder; Foot,2,0,2,48,10-Day IL; 10-Day IL
+2019,"Foltynewicz, Mike",Braves,Elbow,1,0,1,30,10-Day IL
+2019,"Fried, Max",Braves,Finger,1,0,1,11,10-Day IL
+2019,"Chacin, Jhoulys",Brewers,Back; Oblique,2,0,2,46,10-Day IL; 10-Day IL
+2019,"Davies, Zach",Brewers,Back,1,0,1,55,10-Day IL
+2019,"Gonzalez, Gio",Brewers,Arm,1,0,1,49,10-Day IL
+2019,"Woodruff, Brandon",Brewers,Oblique,1,0,1,57,10-Day IL
+2019,"Peralta, Freddy",Brewers,Shoulder,1,0,1,16,10-Day IL
+2019,"Burnes, Corbin",Brewers,Shoulder,1,0,1,16,10-Day IL
+2019,"Archer, Chris",Pirates,Thumb; Shoulder,2,1,1,57,10-Day IL; 60-Day IL
+2019,"Taillon, Jameson",Pirates,Elbow,1,1,0,148,60-Day IL
+2019,"Davis, Rookie",Pirates,Finger,1,1,0,65,60-Day IL
+2019,"Holmes, Clay",Pirates,Arm; Quad,2,0,2,29,10-Day IL; 10-Day IL
+2019,"Vargas, Jason",Mets,Hamstring,1,0,1,19,10-Day IL
+2019,"Syndergaard, Noah",Mets,Hamstring,1,0,1,14,10-Day IL
+2019,"Wheeler, Zack",Mets,Shoulder,1,0,1,14,10-Day IL
+2019,"deGrom, Jacob",Mets,Elbow,1,0,1,10,10-Day IL
+2019,"Lugo, Seth",Mets,Shoulder,1,0,1,11,10-Day IL
+2019,"Pineda, Michael",Twins,Knee; Arm,2,0,2,23,10-Day IL; 10-Day IL
+2019,"Odorizzi, Jake",Twins,Finger,1,0,1,10,10-Day IL
+2019,"Gibson, Kyle",Twins,Stomach,1,0,1,9,10-Day IL
+2019,"Glasnow, Tyler",Rays,Arm; Arm,2,1,1,119,15-Day IL; 60-Day IL
+2019,"Snell, Blake",Rays,Toe; Elbow,2,0,2,67,10-Day IL; 10-Day IL
+2019,"Chirinos, Yonny",Rays,Finger,1,0,1,47,10-Day IL
+2019,"López, Pablo",Marlins,Shoulder,1,0,1,68,10-Day IL
+2019,"Yamamoto, Jordan",Marlins,Arm,1,0,1,24,10-Day IL
+2019,"Springs, Jeffrey",Rangers,Biceps,1,1,0,76,10-Day IL -> 60-Day IL
+2019,"Sampson, Adrian",Rangers,Back,1,0,1,13,10-Day IL
+2020,"Sale, Chris",Red Sox,Elbow Tommy John,1,1,0,66,60-Day IL
+2020,"Rodriguez, Eduardo",Red Sox,Heart,1,1,0,67,60-Day IL
+2020,"Eovaldi, Nathan",Red Sox,Calf,1,0,1,13,10-Day IL
+2020,"Godley, Zack",Red Sox,Elbow,1,1,0,21,60-Day IL
+2020,"Triggs, Andrew",Red Sox,Back,1,0,1,14,10-Day IL
+2020,"Verlander, Justin",Astros,Arm,1,0,1,63,10-Day IL
+2020,"Peacock, Brad",Astros,Shoulder; Shoulder,2,0,2,54,10-Day IL; 10-Day IL
+2020,"Armenteros, Rogelio",Astros,Elbow Tommy John,1,1,0,67,60-Day IL
+2020,"McCullers, Lance",Astros,Neck,1,0,1,9,10-Day IL
+2020,"Strasburg, Stephen",Nationals,Hand,1,1,0,44,60-Day IL
+2020,"Mikolas, Miles",Cardinals,Elbow,1,1,0,62,60-Day IL
+2020,"Martinez, Carlos",Cardinals,COVID 19; Oblique,2,0,2,39,10-Day IL; 10-Day IL
+2020,"Kim, Kwang-hyun",Cardinals,Undisclosed,1,0,1,12,10-Day IL
+2020,"Sanchez, Ricardo",Cardinals,Illness; Elbow,2,1,1,52,10-Day IL; 60-Day IL
+2020,"Hudson, Dakota",Cardinals,Elbow,1,1,0,10,60-Day IL
+2020,"Gant, John",Cardinals,Groin,1,0,1,3,10-Day IL
+2020,"Gomber, Austin",Cardinals,Undisclosed,1,0,1,6,10-Day IL
+2020,"Severino, Luis",Yankees,Elbow Tommy John,1,1,0,66,60-Day IL
+2020,"Paxton, James",Yankees,Hip,1,1,0,38,60-Day IL
+2020,"Tanaka, Masahiro",Yankees,Concussion,1,0,1,9,10-Day IL
+2020,"Cessa, Luis",Yankees,COVID 19,1,0,1,14,10-Day IL
+2020,"Zimmermann, Jordan",Tigers,Arm,1,1,0,49,60-Day IL
+2020,"Nova, Ivan",Tigers,Arm,1,1,0,44,60-Day IL
+2020,"Agrazal, Dario",Tigers,Arm,1,1,0,63,60-Day IL
+2020,"Odorizzi, Jake",Twins,Back; Concussion; Finger,3,0,3,52,10-Day IL; 10-Day IL; 10-Day IL
+2020,"Bailey, Homer",Twins,Biceps,1,1,0,51,60-Day IL
+2020,"Littell, Zack",Twins,Hamstring; Elbow,2,0,2,28,10-Day IL; 10-Day IL
+2020,"Hamels, Cole",Braves,Arm; Shoulder,2,2,0,65,60-Day IL; 60-Day IL
+2020,"Soroka, Michael",Braves,Knee ACL,1,1,0,55,60-Day IL
+2020,"Milone, Tommy",Braves,Elbow,1,0,1,18,10-Day IL
+2020,"Fried, Max",Braves,Back,1,0,1,11,10-Day IL
+2020,"Pfeifer, Philip",Braves,Leg,1,1,0,67,60-Day IL
+2020,"Kluber, Corey",Rangers,Elbow,1,1,0,62,60-Day IL
+2020,"Samardzija, Jeff",Giants,Shoulder,1,0,1,51,10-Day IL
+2020,"Cahill, Trevor",Giants,Finger,1,0,1,20,10-Day IL
+2020,"Beede, Tyler",Giants,Elbow Tommy John,1,1,0,66,60-Day IL
+2020,"Syndergaard, Noah",Mets,Elbow Tommy John,1,1,0,67,60-Day IL
+2020,"Stroman, Marcus",Mets,Calf,1,0,1,18,10-Day IL
+2020,"Wacha, Michael",Mets,Shoulder,1,0,1,18,10-Day IL
+2020,"Peterson, David",Mets,Shoulder,1,0,1,10,10-Day IL
+2020,"Archer, Chris",Pirates,Neck,1,1,0,66,60-Day IL
+2020,"Taillon, Jameson",Pirates,Elbow Tommy John,1,1,0,67,60-Day IL
+2020,"Musgrove, Joe",Pirates,Arm,1,0,1,22,10-Day IL
+2020,"Holmes, Clay",Pirates,Arm,1,1,0,62,60-Day IL
+2020,"Keller, Mitch",Pirates,Oblique,1,0,1,43,10-Day IL
+2020,"Quintana, Jose",Cubs,Thumb; Arm,2,0,2,55,10-Day IL; 10-Day IL
+2020,"Rodon, Carlos",White Sox,Shoulder,1,1,0,51,60-Day IL
+2020,"Keuchel, Dallas",White Sox,Back,1,0,1,12,10-Day IL
+2020,"Gonzalez, Gio",White Sox,Groin,1,0,1,12,10-Day IL
+2020,"Bumgarner, Madison",Diamondbacks,Back; Back,2,0,2,50,10-Day IL; 10-Day IL
+2020,"Kelly, Merrill",Diamondbacks,Shoulder,1,1,0,35,60-Day IL
+2020,"Morton, Charlie",Rays,Shoulder,1,0,1,23,10-Day IL
+2020,"Chirinos, Yonny",Rays,Arm; Elbow Tommy John,2,1,1,52,10-Day IL; 60-Day IL
+2020,"McKay, Brendan",Rays,Shoulder,1,1,0,18,60-Day IL
+2020,"Kershaw, Clayton",Dodgers,Back,1,0,1,10,10-Day IL
+2020,"Wood, Alex",Dodgers,Shoulder,1,0,1,35,10-Day IL
+2020,"Buehler, Walker",Dodgers,Finger; Hand,2,0,2,21,10-Day IL; 10-Day IL
+2020,"Miley, Wade",Reds,Groin; Shoulder,2,0,2,38,10-Day IL; 10-Day IL
+2020,"Gray, Sonny",Reds,Back,1,0,1,9,10-Day IL
+2020,"DeSclafani, Anthony",Reds,Shoulder,1,0,1,10,10-Day IL
+2020,"Arrieta, Jake",Phillies,Hamstring,1,0,1,12,10-Day IL
+2020,"Suarez, Ranger",Phillies,COVID 19,1,0,1,39,10-Day IL
+2020,"Howard, Spencer",Phillies,Shoulder,1,0,1,11,10-Day IL
+2020,"Gray, Jon",Rockies,Shoulder,1,0,1,26,10-Day IL
+2020,"Gonzalez, Chi Chi",Rockies,Biceps,1,0,1,22,10-Day IL
+2020,"Lambert, Peter",Rockies,Elbow Tommy John,1,1,0,67,60-Day IL
+2020,"Cobb, Alex",Orioles,COVID 19,1,0,1,8,10-Day IL
+2020,"LeBlanc, Wade",Orioles,Elbow,1,1,0,34,60-Day IL
+2020,"Means, John",Orioles,Shoulder; COVID 19,2,0,2,12,10-Day IL; 10-Day IL
+2020,"Shoemaker, Matt",Blue Jays,Shoulder,1,0,1,30,10-Day IL
+2020,"Diaz, Yennsy",Blue Jays,Arm,1,1,0,67,60-Day IL
+2020,"Teherán, Julio",Angels,COVID 19,1,0,1,13,10-Day IL
+2020,"Griffin, Foster",Royals,Arm,1,1,0,62,60-Day IL
+2020,"Sparkman, Glenn",Royals,Arm,1,1,0,53,60-Day IL
+2020,"Adams, Chance",Royals,Undisclosed,1,0,1,15,10-Day IL
+2020,"Harvey, Matt",Royals,Arm,1,1,0,12,60-Day IL
+2020,"Bautista, Gerson",Mariners,Elbow,1,1,0,67,60-Day IL
+2020,"Cortes, Nestor",Mariners,Elbow,1,1,0,44,60-Day IL
+2020,"Anderson, Brett",Brewers,Finger,1,0,1,9,10-Day IL
+2020,"Lauer, Eric",Brewers,Illness,1,0,1,2,10-Day IL
+2020,"Neidert, Nick",Marlins,COVID 19,1,0,1,40,10-Day IL
+2020,"Alcantara, Sandy",Marlins,COVID 19,1,0,1,26,10-Day IL
+2020,"Mengden, Daniel",Athletics,Undisclosed,1,0,1,18,10-Day IL
+2020,"Espinoza, Anderson",Padres,Elbow Tommy John,1,1,0,67,60-Day IL
+2021,"Verlander, Justin",Astros,Elbow Tommy John,1,1,0,186,60-Day IL
+2021,"Greinke, Zack",Astros,COVID 19; Neck,2,0,2,27,10-Day IL; 10-Day IL
+2021,"Odorizzi, Jake",Astros,Oblique; Foot,2,0,2,45,10-Day IL; 10-Day IL
+2021,"McCullers, Lance",Astros,Shoulder,1,0,1,23,10-Day IL
+2021,"Valdez, Framber",Astros,Finger,1,0,1,57,10-Day IL
+2021,"Strasburg, Stephen",Nationals,Shoulder; Neck,2,1,1,160,10-Day IL; 60-Day IL
+2021,"Scherzer, Max",Nationals,Groin,1,0,1,10,10-Day IL
+2021,"Corbin, Patrick",Nationals,COVID 19,1,0,1,5,10-Day IL
+2021,"Lester, Jon",Nationals,COVID 19,1,0,1,25,10-Day IL
+2021,"Fedde, Erick",Nationals,COVID 19; Oblique,2,0,2,36,10-Day IL; 10-Day IL
+2021,"Rogers, Josh",Nationals,Hamstring,1,0,1,2,10-Day IL
+2021,"deGrom, Jacob",Mets,Back; Arm,2,1,1,93,10-Day IL; 60-Day IL
+2021,"Syndergaard, Noah",Mets,Elbow Tommy John; COVID 19,2,1,1,210,60-Day IL; 10-Day IL
+2021,"Lugo, Seth",Mets,Elbow,1,1,0,60,60-Day IL
+2021,"Walker, Taijuan",Mets,Oblique,1,0,1,10,10-Day IL
+2021,"Yamamoto, Jordan",Mets,Shoulder,1,1,0,116,60-Day IL
+2021,"Peterson, David",Mets,Foot,1,1,0,95,60-Day IL
+2021,"Stock, Robert",Mets,Hamstring,1,1,0,75,60-Day IL
+2021,"Sale, Chris",Red Sox,Elbow Tommy John; COVID 19,2,1,1,142,60-Day IL; 10-Day IL
+2021,"Pérez, Martín",Red Sox,COVID 19,1,0,1,15,10-Day IL
+2021,"Rodriguez, Eduardo",Red Sox,Arm,1,0,1,6,10-Day IL
+2021,"Pivetta, Nick",Red Sox,COVID 19; COVID 19,2,0,2,8,10-Day IL; 10-Day IL
+2021,"Mikolas, Miles",Cardinals,Shoulder; Arm,2,1,1,140,10-Day IL; 60-Day IL
+2021,"Martinez, Carlos",Cardinals,Ankle; Thumb,2,1,1,101,10-Day IL; 60-Day IL
+2021,"Flaherty, Jack",Cardinals,Oblique; Shoulder,2,1,1,103,60-Day IL; 10-Day IL
+2021,"Kim, Kwang-hyun",Cardinals,Back; Back; Elbow,3,0,3,40,10-Day IL; 10-Day IL; 10-Day IL
+2021,"Hudson, Dakota",Cardinals,Elbow Tommy John,1,1,0,176,60-Day IL
+2021,"LeBlanc, Wade",Cardinals,Elbow,1,0,1,52,10-Day IL
+2021,"Wainwright, Adam",Cardinals,COVID 19,1,0,1,3,10-Day IL
+2021,"Severino, Luis",Yankees,Elbow Tommy John,1,1,0,172,60-Day IL
+2021,"Kluber, Corey",Yankees,Shoulder,1,1,0,96,60-Day IL
+2021,"Cole, Gerrit",Yankees,COVID 19,1,0,1,13,10-Day IL
+2021,"Schmidt, Clarke",Yankees,Elbow,1,1,0,132,60-Day IL
+2021,"Taillon, Jameson",Yankees,Ankle,1,0,1,20,10-Day IL
+2021,"King, Michael",Yankees,Finger,1,1,0,67,60-Day IL
+2021,"Montgomery, Jordan",Yankees,COVID 19,1,0,1,14,10-Day IL
+2021,"Holmes, Clay",Yankees,COVID 19,1,0,1,12,10-Day IL
+2021,"Cortes, Nestor",Yankees,COVID 19,1,0,1,8,10-Day IL
+2021,"Kershaw, Clayton",Dodgers,Arm; Arm,2,1,1,70,60-Day IL; 10-Day IL
+2021,"Price, David",Dodgers,Hamstring,1,0,1,21,10-Day IL
+2021,"May, Dustin",Dodgers,Arm,1,1,0,155,60-Day IL
+2021,"Gonsolin, Tony",Dodgers,Shoulder; Shoulder,2,1,1,109,10-Day IL -> 60-Day IL; 10-Day IL
+2021,"Hamels, Cole",Dodgers,Shoulder,1,1,0,49,60-Day IL
+2021,"Urias, Julio",Dodgers,Calf,1,0,1,10,10-Day IL
+2021,"White, Mitch",Dodgers,Undisclosed,1,0,1,2,10-Day IL
+2021,"Cueto, Johnny",Giants,Arm; Arm; COVID 19; Elbow,4,0,4,69,10-Day IL; 10-Day IL; 10-Day IL; 10-Day IL
+2021,"Sanchez, Aaron",Giants,Biceps,1,1,0,85,60-Day IL
+2021,"Gausman, Kevin",Giants,Illness; COVID 19,2,0,2,7,10-Day IL; 10-Day IL
+2021,"DeSclafani, Anthony",Giants,COVID 19; Ankle,2,0,2,19,10-Day IL; 10-Day IL
+2021,"Wood, Alex",Giants,Back; COVID 19,2,0,2,36,10-Day IL; 10-Day IL
+2021,"Beede, Tyler",Giants,Elbow Tommy John; Back,2,2,0,144,60-Day IL; 60-Day IL
+2021,"Webb, Logan",Giants,Undisclosed; Shoulder; Shoulder,3,0,3,51,10-Day IL; 10-Day IL; 10-Day IL
+2021,"Kazmir, Scott",Giants,Hamstring,1,0,1,3,10-Day IL
+2021,"Duffy, Danny",Royals,Arm; Arm,2,1,1,116,10-Day IL; 60-Day IL
+2021,"Minor, Mike",Royals,Shoulder,1,0,1,19,10-Day IL
+2021,"Bolaños, Ronald",Royals,Arm,1,1,0,111,60-Day IL
+2021,"Singer, Brady",Royals,Shoulder; Shoulder; COVID 19; COVID 19; Biceps,5,0,5,59,10-Day IL; 10-Day IL; 10-Day IL; 10-Day IL; 10-Day IL
+2021,"Paxton, James",Mariners,Arm,1,1,0,180,60-Day IL
+2021,"Gonzales, Marco",Mariners,Arm,1,0,1,33,10-Day IL
+2021,"Margevicius, Nick",Mariners,Shoulder,1,1,0,161,60-Day IL
+2021,"Newsome, Ljay",Mariners,Elbow,1,1,0,150,60-Day IL
+2021,"Dunn, Justin",Mariners,Shoulder; Shoulder,2,1,1,116,10-Day IL; 60-Day IL
+2021,"Sheffield, Justus",Mariners,Arm,1,0,1,56,10-Day IL
+2021,"Kikuchi, Yusei",Mariners,COVID 19,1,0,1,1,10-Day IL
+2021,"Bumgarner, Madison",Diamondbacks,Shoulder; Shoulder,2,0,2,86,10-Day IL; 10-Day IL
+2021,"Kelly, Merrill",Diamondbacks,Undisclosed; COVID 19,2,0,2,34,10-Day IL; 10-Day IL
+2021,"Gallen, Zac",Diamondbacks,Arm; Elbow; Hamstring,3,0,3,64,10-Day IL; 10-Day IL; 10-Day IL
+2021,"Archer, Chris",Rays,Arm; Hip,2,2,0,156,60-Day IL; 60-Day IL
+2021,"Glasnow, Tyler",Rays,Elbow; Elbow,2,1,1,110,15-Day IL; 60-Day IL
+2021,"Chirinos, Yonny",Rays,Elbow Tommy John,1,1,0,186,60-Day IL
+2021,"Wacha, Michael",Rays,Hamstring,1,0,1,19,10-Day IL
+2021,"Springs, Jeffrey",Rays,Knee,1,1,0,64,10-Day IL -> 60-Day IL
+2021,"Patino, Luis",Rays,Finger,1,0,1,11,10-Day IL
+2021,"McClanahan, Shane",Rays,Back,1,0,1,10,10-Day IL
+2021,"Cobb, Alex",Angels,Finger; Wrist,2,0,2,63,10-Day IL; 10-Day IL
+2021,"Bundy, Dylan",Angels,Shoulder,1,1,0,40,60-Day IL
+2021,"Quintana, Jose",Angels,Shoulder,1,0,1,21,10-Day IL
+2021,"Sandoval, Patrick",Angels,Back,1,1,0,50,60-Day IL
+2021,"Detmers, Reid",Angels,COVID 19,1,0,1,29,10-Day IL
+2021,"Rodriguez, Chris",Angels,Shoulder,1,0,1,28,10-Day IL
+2021,"Tyler, Kyle",Angels,Toe,1,0,1,12,10-Day IL
+2021,"Barria, Jaime",Angels,Shoulder,1,0,1,8,10-Day IL
+2021,"Mayers, Mike",Angels,Undisclosed,1,0,1,2,10-Day IL
+2021,"Lorenzen, Michael",Reds,Shoulder; Hamstring,2,1,1,118,60-Day IL; 10-Day IL
+2021,"Gray, Sonny",Reds,Back; Groin; Ribs,3,0,3,49,10-Day IL; 10-Day IL; 10-Day IL
+2021,"Miley, Wade",Reds,Foot; Neck,2,0,2,22,10-Day IL; 10-Day IL
+2021,"Bailey, Brandon",Reds,Elbow Tommy John,1,1,0,186,60-Day IL
+2021,"Boyd, Matthew",Tigers,Arm; Elbow,2,1,1,100,60-Day IL; 10-Day IL
+2021,"Teherán, Julio",Tigers,Shoulder,1,1,0,180,60-Day IL
+2021,"Garcia, Rony",Tigers,Abdominal; Abdominal; Knee,3,1,2,146,10-Day IL; 10-Day IL; 60-Day IL
+2021,"Darvish, Yu",Padres,Hip; Back; Hip,3,0,3,27,10-Day IL; 10-Day IL; 10-Day IL
+2021,"Snell, Blake",Padres,Illness; Stomach; Groin,3,0,3,31,10-Day IL; 10-Day IL; 10-Day IL
+2021,"Paddack, Chris",Padres,Undisclosed; Oblique; Elbow,3,0,3,61,10-Day IL; 10-Day IL; 10-Day IL
+2021,"Arrieta, Jake",Padres / Cubs,Hamstring; Thumb; Hamstring,3,0,3,48,10-Day IL; 10-Day IL; 10-Day IL
+2021,"Weathers, Ryan",Padres,Ankle,1,0,1,11,10-Day IL
+2021,"Fiers, Michael",Athletics,Hip; Elbow,2,1,1,175,10-Day IL; 60-Day IL
+2021,"Bassitt, Chris",Athletics,Head,1,0,1,36,10-Day IL
+2021,"Luzardo, Jesús",Athletics,Hand,1,0,1,28,10-Day IL
+2021,"Kaprielian, James",Athletics,Shoulder,1,0,1,8,10-Day IL
+2021,"Pineda, Michael",Twins,Thigh; Elbow; Oblique,3,0,3,56,10-Day IL; 10-Day IL; 10-Day IL
+2021,"Colina, Edwar",Twins,Elbow,1,1,0,186,60-Day IL
+2021,"Dobnak, Randy",Twins,Finger; Finger,2,2,0,98,60-Day IL; 60-Day IL
+2021,"Gant, John",Twins,Abdominal; Groin,2,0,2,13,10-Day IL; 10-Day IL
+2021,"Thorpe, Lewis",Twins,Shoulder,1,1,0,46,60-Day IL
+2021,"Ober, Bailey",Twins,Hip,1,0,1,6,10-Day IL
+2021,"Soroka, Michael",Braves,Achilles,1,1,0,186,60-Day IL
+2021,"Fried, Max",Braves,Hamstring; Finger,2,0,2,32,10-Day IL; 10-Day IL
+2021,"Ynoa, Huascar",Braves,Hand,1,1,0,92,60-Day IL
+2021,"Freeland, Kyle",Rockies,Shoulder,1,0,1,54,10-Day IL
+2021,"Gray, Jon",Rockies,Arm; Arm,2,0,2,27,10-Day IL; 10-Day IL
+2021,"Lambert, Peter",Rockies,Elbow Tommy John,1,1,0,176,60-Day IL
+2021,"Gonzalez, Chi Chi",Rockies,COVID 19; Oblique,2,0,2,45,10-Day IL; 10-Day IL
+2021,"Gomber, Austin",Rockies,Arm; Back,2,1,1,61,10-Day IL; 60-Day IL
+2021,"Chacin, Jhoulys",Rockies,COVID 19,1,0,1,12,10-Day IL
+2021,"Ryu, Hyun-Jin",Blue Jays,Buttocks; Neck,2,0,2,18,10-Day IL; 10-Day IL
+2021,"Milone, Tommy",Blue Jays,Shoulder,1,1,0,100,60-Day IL
+2021,"Ray, Robbie",Blue Jays,Elbow,1,0,1,11,10-Day IL
+2021,"Kay, Anthony",Blue Jays,Finger; COVID 19,2,0,2,26,10-Day IL; 10-Day IL
+2021,"Manoah, Alek",Blue Jays,Back,1,0,1,15,10-Day IL
+2021,"Zeuch, T.J.",Blue Jays,Shoulder,1,0,1,11,10-Day IL
+2021,"Arihara, Kohei",Rangers,Finger,1,1,0,115,60-Day IL
+2021,"Gibson, Kyle",Rangers,Groin,1,0,1,13,10-Day IL
+2021,"Foltynewicz, Mike",Rangers,COVID 19,1,0,1,27,10-Day IL
+2021,"Anderson, Drew",Rangers,COVID 19,1,0,1,22,10-Day IL
+2021,"Howard, Spencer",Rangers,COVID 19,1,0,1,11,10-Day IL
+2021,"Eflin, Zach",Phillies,Foot; Knee,2,1,1,75,10-Day IL; 60-Day IL
+2021,"Nola, Aaron",Phillies,COVID 19,1,0,1,9,10-Day IL
+2021,"Cahill, Trevor",Pirates,Calf; Calf,2,1,1,135,10-Day IL; 60-Day IL
+2021,"Soriano, Jose",Pirates,Elbow Tommy John,1,1,0,186,60-Day IL
+2021,"Ponce, Cody",Pirates,Arm,1,0,1,17,10-Day IL
+2021,"Overton, Connor",Pirates,Shoulder,1,0,1,6,10-Day IL
+2021,"Keller, Mitch",Pirates,COVID 19,1,0,1,2,10-Day IL
+2021,"Lynn, Lance",White Sox,Arm; Knee,2,0,2,25,10-Day IL; 10-Day IL
+2021,"Rodon, Carlos",White Sox,Shoulder,1,0,1,18,10-Day IL
+2021,"Giolito, Lucas",White Sox,Hamstring,1,0,1,12,10-Day IL
+2021,"Crochet, Garrett",White Sox,Back,1,0,1,11,10-Day IL
+2021,"Cease, Dylan",White Sox,COVID 19,1,0,1,2,10-Day IL
+2021,"Stewart, Kohl",Cubs,Elbow,1,1,0,90,60-Day IL
+2021,"Steele, Justin",Cubs,Hamstring,1,0,1,48,10-Day IL
+2021,"Mills, Alec",Cubs,Back,1,0,1,23,10-Day IL
+2021,"Anderson, Brett",Brewers,Hamstring; Knee; Shoulder,3,0,3,49,10-Day IL; 10-Day IL; 10-Day IL
+2021,"Lindblom, Josh",Brewers,Knee,1,0,1,19,10-Day IL
+2021,"Peralta, Freddy",Brewers,Shoulder,1,0,1,15,10-Day IL
+2021,"Godley, Zack",Brewers,Finger,1,0,1,12,10-Day IL
+2021,"Burnes, Corbin",Brewers,COVID 19,1,0,1,14,10-Day IL
+2021,"Lauer, Eric",Brewers,COVID 19,1,0,1,11,10-Day IL
+2021,"Poteet, Cody",Marlins,Knee MCL; Knee,2,1,1,114,10-Day IL; 60-Day IL
+2021,"López, Pablo",Marlins,Shoulder,1,1,0,79,15-Day IL -> 60-Day IL
+2021,"Neidert, Nick",Marlins,Biceps,1,0,1,32,10-Day IL
+2021,"Rogers, Trevor",Marlins,COVID 19; Back,2,0,2,11,10-Day IL; 10-Day IL
+2021,"Cabrera, Edward",Marlins,Finger,1,0,1,3,10-Day IL
+2021,"Zimmermann, Bruce",Orioles,Biceps,1,1,0,102,60-Day IL
+2021,"Means, John",Orioles,Shoulder,1,0,1,44,10-Day IL
+2021,"Harvey, Matt",Orioles,Knee,1,1,0,25,60-Day IL
+2021,"Bieber, Shane",Indians,Shoulder,1,1,0,102,60-Day IL
+2021,"Plesac, Zach",Indians,Thumb,1,0,1,44,10-Day IL
+2022,"Sale, Chris",Red Sox,Ribs; Finger,2,2,0,178,60-Day IL; 60-Day IL
+2022,"Eovaldi, Nathan",Red Sox,Back; Neck,2,0,2,73,15-Day IL; 15-Day IL
+2022,"Paxton, James",Red Sox,Elbow Tommy John,1,1,0,185,60-Day IL
+2022,"Wacha, Michael",Red Sox,Back; Shoulder,2,0,2,52,15-Day IL; 15-Day IL
+2022,"Houck, Tanner",Red Sox,Back,1,1,0,57,60-Day IL
+2022,"Danish, Tyler",Red Sox,Elbow,1,0,1,53,15-Day IL
+2022,"Crawford, Kutter",Red Sox,Shoulder,1,0,1,32,15-Day IL
+2022,"Bello, Brayan",Red Sox,Groin,1,0,1,19,15-Day IL
+2022,"Strasburg, Stephen",Nationals,Neck; Ribs,2,1,1,180,10-Day IL; 60-Day IL
+2022,"Sánchez, Aníbal",Nationals,Back,1,1,0,101,60-Day IL
+2022,"Lee, Evan",Nationals,Arm,1,1,0,110,60-Day IL
+2022,"Tetreault, Jackson",Nationals,Shoulder,1,1,0,94,60-Day IL
+2022,"Fedde, Erick",Nationals,Shoulder,1,0,1,24,15-Day IL
+2022,"Gore, MacKenzie",Nationals,Elbow,1,0,1,72,15-Day IL
+2022,"Rogers, Josh",Nationals,Shoulder,1,0,1,50,15-Day IL
+2022,"Cavalli, Cade",Nationals,Shoulder,1,0,1,37,15-Day IL
+2022,"deGrom, Jacob",Mets,Shoulder,1,1,0,117,60-Day IL
+2022,"Scherzer, Max",Mets,Oblique; Oblique,2,0,2,58,15-Day IL; 15-Day IL
+2022,"Walker, Taijuan",Mets,Shoulder,1,0,1,18,10-Day IL
+2022,"Megill, Tylor",Mets,Biceps; Shoulder / COVID 19,2,1,1,125,15-Day IL; 60-Day IL -> 10-Day IL
+2022,"Bassitt, Chris",Mets,COVID 19,1,0,1,7,10-Day IL
+2022,"Price, David",Dodgers,COVID 19; Wrist,2,0,2,46,10-Day IL; 15-Day IL
+2022,"Kershaw, Clayton",Dodgers,Arm; Back,2,0,2,55,15-Day IL; 15-Day IL
+2022,"Heaney, Andrew",Dodgers,Shoulder; Shoulder,2,0,2,93,10-Day IL; 15-Day IL
+2022,"Buehler, Walker",Dodgers,Arm,1,1,0,117,60-Day IL
+2022,"Duffy, Danny",Dodgers,Arm,1,1,0,185,60-Day IL
+2022,"Gonsolin, Tony",Dodgers,Arm,1,0,1,38,15-Day IL
+2022,"White, Mitch",Dodgers,COVID 19,1,0,1,17,10-Day IL
+2022,"May, Dustin",Dodgers,Elbow Tommy John; Back,2,1,1,149,60-Day IL; 15-Day IL
+2022,"Miley, Wade",Cubs,Elbow; Shoulder,2,1,1,136,15-Day IL; 60-Day IL
+2022,"Hendricks, Kyle",Cubs,Shoulder,1,1,0,92,60-Day IL
+2022,"Stroman, Marcus",Cubs,COVID 19; Shoulder,2,0,2,40,10-Day IL; 15-Day IL
+2022,"Mills, Alec",Cubs,Back; Back,2,2,0,156,60-Day IL; 60-Day IL
+2022,"Steele, Justin",Cubs,Back,1,0,1,31,15-Day IL
+2022,"Ryu, Hyun-Jin",Blue Jays,Arm; Arm,2,1,1,153,10-Day IL; 60-Day IL
+2022,"Kikuchi, Yusei",Blue Jays,Neck,1,0,1,23,15-Day IL
+2022,"McCullers, Lance",Astros,Arm,1,1,0,131,60-Day IL
+2022,"Verlander, Justin",Astros,Calf,1,0,1,17,15-Day IL
+2022,"Odorizzi, Jake",Astros,Leg,1,0,1,48,15-Day IL
+2022,"DeSclafani, Anthony",Giants,Ankle; Ankle,2,1,1,66,60-Day IL; 15-Day IL
+2022,"Boyd, Matthew",Giants,Arm,1,1,0,150,60-Day IL
+2022,"Wood, Alex",Giants,Shoulder,1,1,0,35,60-Day IL
+2022,"Cobb, Alex",Giants,Groin; Neck,2,0,2,24,10-Day IL; 15-Day IL
+2022,"Rodon, Carlos",Giants,COVID 19,1,0,1,2,10-Day IL
+2022,"Littell, Zack",Giants,COVID 19; Oblique,2,0,2,48,10-Day IL; 15-Day IL
+2022,"Webb, Logan",Giants,Back,1,0,1,4,15-Day IL
+2022,"Gray, Sonny",Twins,Hamstring; Pectoral; Hamstring,3,0,3,52,10-Day IL; 15-Day IL; 15-Day IL
+2022,"Paddack, Chris",Twins,Elbow,1,1,0,149,60-Day IL
+2022,"Mahle, Tyler",Twins / Reds,Shoulder; Shoulder; Shoulder,3,0,3,66,15-Day IL; 15-Day IL; 15-Day IL
+2022,"Dobnak, Randy",Twins,Finger,1,1,0,163,60-Day IL
+2022,"Romero, Jhon",Twins,Biceps,1,1,0,169,60-Day IL
+2022,"Archer, Chris",Twins,Hip; Pectoral,2,0,2,37,15-Day IL; 15-Day IL
+2022,"Ober, Bailey",Twins,Groin; Groin,2,1,1,123,10-Day IL; 60-Day IL
+2022,"Bundy, Dylan",Twins,COVID 19,1,0,1,12,10-Day IL
+2022,"Winder, Josh",Twins,Shoulder,1,0,1,36,15-Day IL
+2022,"Ryan, Joe",Twins,COVID 19,1,0,1,20,10-Day IL
+2022,"Wheeler, Zack",Phillies,COVID 19; Arm,2,0,2,34,10-Day IL; 15-Day IL
+2022,"Eflin, Zach",Phillies,COVID 19; Knee,2,1,1,85,10-Day IL; 60-Day IL
+2022,"Jones, Damon",Phillies,Shoulder,1,1,0,101,60-Day IL
+2022,"Nola, Aaron",Phillies,COVID 19,1,0,1,3,10-Day IL
+2022,"Gibson, Kyle",Phillies,COVID 19,1,0,1,3,10-Day IL
+2022,"Appel, Mark",Phillies,Elbow,1,1,0,24,60-Day IL
+2022,"Suarez, Ranger",Phillies,Back,1,0,1,16,15-Day IL
+2022,"McArthur, James",Phillies,Elbow,1,1,0,99,60-Day IL
+2022,"Lynn, Lance",White Sox,Knee,1,1,0,70,60-Day IL
+2022,"Giolito, Lucas",White Sox,Knee; COVID 19,2,0,2,20,10-Day IL; 10-Day IL
+2022,"Crochet, Garrett",White Sox,Elbow Tommy John,1,1,0,185,60-Day IL
+2022,"Stiever, Jonathan",White Sox,Back,1,1,0,185,60-Day IL
+2022,"Glasnow, Tyler",Rays,Elbow Tommy John,1,1,0,177,60-Day IL
+2022,"Chirinos, Yonny",Rays,Elbow,1,1,0,155,60-Day IL
+2022,"Patino, Luis",Rays,Oblique,1,1,0,94,60-Day IL
+2022,"Baz, Shane",Rays,Elbow; Elbow Tommy John,2,2,0,152,60-Day IL; 60-Day IL
+2022,"McKay, Brendan",Rays,Neck; Elbow Tommy John,2,2,0,168,60-Day IL; 60-Day IL
+2022,"Springs, Jeffrey",Rays,COVID 19; Leg,2,0,2,18,10-Day IL; 15-Day IL
+2022,"Rasmussen, Drew",Rays,Hamstring,1,0,1,20,15-Day IL
+2022,"McClanahan, Shane",Rays,Shoulder,1,0,1,15,15-Day IL
+2022,"Minor, Mike",Reds,Shoulder; Shoulder,2,0,2,73,15-Day IL; 15-Day IL
+2022,"Castillo, Luis",Reds,Shoulder,1,0,1,35,15-Day IL
+2022,"Gutierrez, Vladimir",Reds,Elbow,1,1,0,123,60-Day IL
+2022,"Overton, Connor",Reds,Back,1,1,0,122,60-Day IL
+2022,"Cessa, Luis",Reds,Abdominal,1,0,1,26,15-Day IL
+2022,"Lodolo, Nick",Reds,Back,1,1,0,68,60-Day IL
+2022,"Greene, Hunter",Reds,Shoulder,1,0,1,46,15-Day IL
+2022,"Dunn, Justin",Reds,Shoulder; COVID 19; Shoulder,3,1,2,134,60-Day IL; 10-Day IL; 15-Day IL
+2022,"Zeuch, T.J.",Reds,Back,1,0,1,20,15-Day IL
+2022,"Pineda, Michael",Tigers,Hand; Arm,2,0,2,86,15-Day IL; 15-Day IL
+2022,"Rodriguez, Eduardo",Tigers,Ribs,1,0,1,25,15-Day IL
+2022,"Mize, Casey",Tigers,Knee ACL,1,1,0,173,60-Day IL
+2022,"Manning, Matt",Tigers,Shoulder; Arm,2,2,0,114,60-Day IL; 60-Day IL
+2022,"Garcia, Rony",Tigers,Shoulder; Shoulder,2,1,1,94,15-Day IL; 60-Day IL
+2022,"Skubal, Tarik",Tigers,Arm,1,1,0,64,60-Day IL
+2022,"Gray, Jon",Rangers,Finger; Knee MCL; Oblique,3,0,3,61,10-Day IL; 10-Day IL; 15-Day IL
+2022,"Howard, Spencer",Rangers,Finger; Shoulder,2,0,2,60,10-Day IL; 15-Day IL
+2022,"Richards, Garrett",Rangers,Finger,1,0,1,9,15-Day IL
+2022,"Ragans, Cole",Rangers,Calf; Calf,2,0,2,15,15-Day IL; 15-Day IL
+2022,"Otto, Glenn",Rangers,COVID 19,1,0,1,15,10-Day IL
+2022,"Severino, Luis",Yankees,COVID 19; Back,2,1,1,70,10-Day IL; 60-Day IL
+2022,"Montas, Frankie",Yankees,Shoulder,1,0,1,16,15-Day IL
+2022,"King, Michael",Yankees,Elbow,1,1,0,75,60-Day IL
+2022,"Gil, Luis",Yankees,Elbow,1,1,0,39,60-Day IL
+2022,"Holmes, Clay",Yankees,Back,1,0,1,12,15-Day IL
+2022,"Cortes, Nestor",Yankees,Groin,1,0,1,14,15-Day IL
+2022,"Flaherty, Jack",Cardinals,Shoulder; Shoulder,2,2,0,142,60-Day IL; 60-Day IL
+2022,"Wainwright, Adam",Cardinals,COVID 19,1,0,1,9,10-Day IL
+2022,"Hudson, Dakota",Cardinals,Neck,1,0,1,15,15-Day IL
+2022,"Means, John",Orioles,Elbow,1,1,0,173,60-Day IL
+2022,"Kremer, Dean",Orioles,Oblique,1,0,1,58,10-Day IL
+2022,"Bradish, Kyle",Orioles,Shoulder,1,0,1,35,15-Day IL
+2022,"Greinke, Zack",Royals,Arm; Arm,2,0,2,42,15-Day IL; 15-Day IL
+2022,"Bolaños, Ronald",Royals,COVID 19,1,0,1,2,10-Day IL
+2022,"Snell, Blake",Padres,Hip,1,0,1,37,10-Day IL
+2022,"Musgrove, Joe",Padres,COVID 19,1,0,1,6,10-Day IL
+2022,"Woodruff, Brandon",Brewers,Ankle,1,0,1,31,10-Day IL
+2022,"Peralta, Freddy",Brewers,Arm; Shoulder,2,1,1,88,60-Day IL; 15-Day IL
+2022,"Lauer, Eric",Brewers,Elbow,1,0,1,13,15-Day IL
+2022,"Ashby, Aaron",Brewers,Arm; Shoulder,2,0,2,44,15-Day IL; 15-Day IL
+2022,"Soroka, Michael",Braves,Achilles,1,1,0,150,60-Day IL
+2022,"Fried, Max",Braves,Concussion,1,0,1,7,7-Day IL
+2022,"Strider, Spencer",Braves,Oblique,1,0,1,12,15-Day IL
+2022,"Ynoa, Huascar",Braves,Elbow,1,1,0,8,60-Day IL
+2022,"Lorenzen, Michael",Angels,Shoulder,1,1,0,67,60-Day IL
+2022,"Rodriguez, Chris",Angels,Shoulder,1,1,0,185,60-Day IL
+2022,"Poteet, Cody",Marlins,Elbow; Elbow,2,1,1,122,15-Day IL; 60-Day IL
+2022,"Luzardo, Jesús",Marlins,Arm,1,1,0,81,15-Day IL -> 60-Day IL
+2022,"Meyer, Max",Marlins,Elbow,1,1,0,74,60-Day IL
+2022,"Cabrera, Edward",Marlins,Elbow; Ankle,2,0,2,53,15-Day IL; 15-Day IL
+2022,"Rogers, Trevor",Marlins,Back; Arm,2,0,2,51,15-Day IL; 15-Day IL
+2022,"Garrett, Braxton",Marlins,Oblique,1,0,1,23,15-Day IL
+2022,"Sanchez, Sixto",Marlins,Shoulder,1,0,1,185,15-Day IL
+2022,"Lambert, Peter",Rockies,Arm,1,0,1,185,10-Day IL
+2022,"Chacin, Jhoulys",Rockies,Toe,1,0,1,24,15-Day IL
+2022,"Plesac, Zach",Guardians,Hand,1,0,1,29,15-Day IL
+2022,"Quantrill, Cal",Guardians,COVID 19,1,0,1,3,10-Day IL
+2022,"Davies, Zach",Diamondbacks,Shoulder,1,0,1,36,15-Day IL
+2022,"Nelson, Ryne",Diamondbacks,Shoulder,1,0,1,15,15-Day IL
+2022,"Milone, Tommy",Mariners,Neck,1,0,1,68,15-Day IL
+2022,"Oller, Adam",Athletics,Ribs,1,0,1,24,15-Day IL
+2022,"Kaprielian, James",Athletics,Shoulder,1,0,1,27,15-Day IL
+2023,"deGrom, Jacob",Rangers,Elbow,1,1,0,156,60-Day IL
+2023,"Odorizzi, Jake",Rangers,Arm,1,1,0,186,60-Day IL
+2023,"Scherzer, Max",Rangers,Arm,1,0,1,19,15-Day IL
+2023,"Eovaldi, Nathan",Rangers,Arm,1,0,1,37,15-Day IL
+2023,"Otto, Glenn",Rangers,Back,1,0,1,92,15-Day IL
+2023,"Howard, Spencer",Rangers,Arm,1,1,0,67,60-Day IL
+2023,"Gray, Jon",Rangers,Arm,1,0,1,3,15-Day IL
+2023,"Strasburg, Stephen",Nationals,Ribs,1,1,0,186,60-Day IL
+2023,"Cavalli, Cade",Nationals,Elbow Tommy John,1,1,0,186,60-Day IL
+2023,"Ward, Thad",Nationals,Shoulder,1,0,1,73,15-Day IL
+2023,"Gore, MacKenzie",Nationals,Finger,1,0,1,23,15-Day IL
+2023,"Irvin, Jake",Nationals,Ankle,1,0,1,10,15-Day IL
+2023,"Rodon, Carlos",Yankees,Arm; Hamstring,2,1,1,114,60-Day IL; 15-Day IL
+2023,"Montas, Frankie",Yankees,Shoulder,1,1,0,184,60-Day IL
+2023,"Severino, Luis",Yankees,Back; Oblique,2,0,2,75,15-Day IL; 15-Day IL
+2023,"Cortes, Nestor",Yankees,Shoulder; Shoulder,2,2,0,110,60-Day IL; 60-Day IL
+2023,"Gil, Luis",Yankees,Elbow Tommy John,1,1,0,186,60-Day IL
+2023,"Ray, Robbie",Mariners,Arm,1,1,0,184,60-Day IL
+2023,"Gonzales, Marco",Mariners,Forearm,1,1,0,121,15-Day IL -> 60-Day IL
+2023,"Hancock, Emerson",Mariners,Shoulder,1,1,0,42,60-Day IL
+2023,"Woo, Bryan",Mariners,Arm,1,0,1,14,15-Day IL
+2023,"Miller, Bryce",Mariners,Finger,1,0,1,13,15-Day IL
+2023,"Buehler, Walker",Dodgers,Elbow Tommy John,1,1,0,186,60-Day IL
+2023,"Syndergaard, Noah",Dodgers,Finger,1,0,1,53,15-Day IL
+2023,"Urias, Julio",Dodgers,Hamstring,1,0,1,42,15-Day IL
+2023,"Kershaw, Clayton",Dodgers,Shoulder,1,0,1,38,15-Day IL
+2023,"Gonsolin, Tony",Dodgers,Ankle; Elbow,2,1,1,71,15-Day IL; 60-Day IL
+2023,"May, Dustin",Dodgers,Elbow,1,1,0,137,60-Day IL
+2023,"Pepiot, Ryan",Dodgers,Oblique,1,1,0,125,60-Day IL
+2023,"Sale, Chris",Red Sox,Shoulder,1,1,0,63,60-Day IL
+2023,"Kluber, Corey",Red Sox,Shoulder,1,1,0,103,60-Day IL
+2023,"Paxton, James",Red Sox,Hamstring; Knee,2,0,2,63,15-Day IL; 15-Day IL
+2023,"Houck, Tanner",Red Sox,Face,1,0,1,67,15-Day IL
+2023,"Bello, Brayan",Red Sox,Arm,1,0,1,18,15-Day IL
+2023,"Crawford, Kutter",Red Sox,Hamstring,1,0,1,14,15-Day IL
+2023,"Márquez, Germán",Rockies,Forearm; Elbow; Elbow,3,1,2,172,15-Day IL; 15-Day IL; 60-Day IL
+2023,"Freeland, Kyle",Rockies,Shoulder; Oblique,2,0,2,32,15-Day IL; 15-Day IL
+2023,"Feltner, Ryan",Rockies,Head; Elbow,2,1,1,132,60-Day IL; 15-Day IL
+2023,"Gomber, Austin",Rockies,Back,1,1,0,24,60-Day IL
+2023,"Lambert, Peter",Rockies,Biceps,1,0,1,16,15-Day IL
+2023,"Musgrove, Joe",Padres,Toe; Shoulder,2,1,1,82,15-Day IL; 60-Day IL
+2023,"Darvish, Yu",Padres,Elbow,1,0,1,35,15-Day IL
+2023,"Lugo, Seth",Padres,Calf,1,0,1,33,15-Day IL
+2023,"Wacha, Michael",Padres,Shoulder,1,0,1,42,15-Day IL
+2023,"Knehr, Reiss",Padres,Elbow,1,1,0,96,60-Day IL
+2023,"Crismatt, Nabil",Padres,Hip,1,0,1,57,15-Day IL
+2023,"McCullers, Lance",Astros,Elbow,1,1,0,186,60-Day IL
+2023,"Garcia, Luis",Astros,Shoulder,1,1,0,153,60-Day IL
+2023,"Verlander, Justin",Mets,Shoulder,1,0,1,35,15-Day IL
+2023,"Quintana, Jose",Mets,Ribs,1,1,0,106,60-Day IL
+2023,"Ryu, Hyun-Jin",Blue Jays,Elbow Tommy John,1,1,0,124,60-Day IL
+2023,"White, Mitch",Blue Jays,Elbow,1,1,0,71,60-Day IL
+2023,"Stroman, Marcus",Cubs,Hip,1,0,1,44,15-Day IL
+2023,"Hendricks, Kyle",Cubs,Shoulder,1,0,1,56,15-Day IL
+2023,"Taillon, Jameson",Cubs,Groin,1,0,1,14,15-Day IL
+2023,"Sampson, Adrian",Cubs,Knee,1,1,0,70,60-Day IL
+2023,"Steele, Justin",Cubs,Arm,1,0,1,14,15-Day IL
+2023,"Fried, Max",Braves,Hamstring; Arm; Finger,3,1,2,112,15-Day IL; 60-Day IL; 15-Day IL
+2023,"Morton, Charlie",Braves,Finger,1,0,1,8,15-Day IL
+2023,"Ynoa, Huascar",Braves,Elbow Tommy John,1,1,0,186,60-Day IL
+2023,"Wright, Kyle",Braves,Shoulder; Shoulder,2,1,1,142,15-Day IL; 15-Day IL -> 60-Day IL
+2023,"Soroka, Michael",Braves,Shoulder,1,1,0,26,60-Day IL
+2023,"Chirinos, Yonny",Braves,Elbow,1,1,0,42,60-Day IL
+2023,"Woodruff, Brandon",Brewers,Shoulder,1,1,0,117,60-Day IL
+2023,"Ashby, Aaron",Brewers,Shoulder,1,1,0,186,60-Day IL
+2023,"Miley, Wade",Brewers,Back; Elbow,2,0,2,50,15-Day IL; 15-Day IL
+2023,"Lauer, Eric",Brewers,Shoulder,1,0,1,23,15-Day IL
+2023,"Teherán, Julio",Brewers,Hip,1,0,1,52,15-Day IL
+2023,"Alexander, Jason",Brewers,Shoulder,1,1,0,100,60-Day IL
+2023,"Boyd, Matthew",Tigers,Elbow Tommy John,1,1,0,97,60-Day IL
+2023,"Rodriguez, Eduardo",Tigers,Finger,1,0,1,36,15-Day IL
+2023,"Mize, Casey",Tigers,Elbow Tommy John,1,1,0,186,60-Day IL
+2023,"Lorenzen, Michael",Tigers,Groin,1,0,1,16,15-Day IL
+2023,"Manning, Matt",Tigers,Foot; Foot,2,1,1,101,60-Day IL; 15-Day IL
+2023,"Skubal, Tarik",Tigers,Arm,1,1,0,96,60-Day IL
+2023,"Mahle, Tyler",Twins,Elbow,1,1,0,152,60-Day IL
+2023,"Paddack, Chris",Twins,Elbow Tommy John,1,1,0,178,60-Day IL
+2023,"Winder, Josh",Twins,Shoulder,1,0,1,28,15-Day IL
+2023,"Ryan, Joe",Twins,Groin,1,0,1,22,15-Day IL
+2023,"Keuchel, Dallas",Twins,Calf,0,0,0,1,15-Day IL
+2023,"Canterino, Matt",Twins,Elbow Tommy John,1,1,0,179,60-Day IL
+2023,"DeSclafani, Anthony",Giants,Shoulder; Elbow,2,1,1,79,15-Day IL; 60-Day IL
+2023,"Wood, Alex",Giants,Hamstring; Back,2,0,2,36,15-Day IL; 15-Day IL
+2023,"Cobb, Alex",Giants,Oblique; Hip,2,0,2,24,15-Day IL; 15-Day IL
+2023,"Springs, Jeffrey",Rays,Elbow,1,1,0,170,60-Day IL
+2023,"Glasnow, Tyler",Rays,Oblique,1,0,1,58,15-Day IL
+2023,"Baz, Shane",Rays,Elbow Tommy John,1,1,0,186,60-Day IL
+2023,"Eflin, Zach",Rays,Back,1,0,1,12,15-Day IL
+2023,"Rasmussen, Drew",Rays,Arm,1,1,0,143,60-Day IL
+2023,"McClanahan, Shane",Rays,Back; Forearm,2,1,1,76,15-Day IL; 15-Day IL -> 60-Day IL
+2023,"Littell, Zack",Rays,Shoulder,1,0,1,21,15-Day IL
+2023,"Bieber, Shane",Guardians,Elbow,1,1,0,69,60-Day IL
+2023,"Quantrill, Cal",Guardians,Shoulder; Shoulder,2,0,2,85,15-Day IL; 15-Day IL
+2023,"Bibee, Tanner",Guardians,Hip,1,1,0,14,60-Day IL
+2023,"Allen, Logan",Guardians,Shoulder,1,0,1,9,15-Day IL
+2023,"Cueto, Johnny",Marlins,Biceps; Illness,2,1,1,109,60-Day IL; 15-Day IL
+2023,"Alcantara, Sandy",Marlins,Arm,1,0,1,28,15-Day IL
+2023,"Meyer, Max",Marlins,Elbow Tommy John,1,1,0,186,60-Day IL
+2023,"Rogers, Trevor",Marlins,Biceps,1,1,0,164,60-Day IL
+2023,"Cabrera, Edward",Marlins,Hand,1,0,1,31,15-Day IL
+2023,"Pérez, Eury",Marlins,Back,1,0,1,9,15-Day IL
+2023,"Wainwright, Adam",Cardinals,Groin; Undisclosed,2,0,2,56,15-Day IL; 15-Day IL
+2023,"Liberatore, Matthew",Cardinals,Back,1,0,1,13,15-Day IL
+2023,"Rucinski, Drew",Athletics,Hamstring; Knee MCL,2,1,1,167,15-Day IL; 60-Day IL
+2023,"Tarnok, Freddy",Athletics,Arm; Calf,2,2,0,152,15-Day IL -> 60-Day IL; 15-Day IL -> 60-Day IL
+2023,"Kaprielian, James",Athletics,Shoulder,1,1,0,94,60-Day IL
+2023,"Davies, Zach",Diamondbacks,Oblique; Back,2,0,2,86,15-Day IL; 15-Day IL
+2023,"Kelly, Merrill",Diamondbacks,Calf,1,0,1,28,15-Day IL
+2023,"Henry, Tommy",Diamondbacks,Elbow,1,1,0,64,60-Day IL
+2023,"Bubic, Kris",Royals,Arm,1,1,0,169,60-Day IL
+2023,"Greinke, Zack",Royals,Shoulder; Elbow,2,0,2,29,15-Day IL; 15-Day IL
+2023,"Singer, Brady",Royals,Back,1,0,1,14,15-Day IL
+2023,"Dunn, Justin",Reds,Shoulder,1,1,0,186,60-Day IL
+2023,"Gutierrez, Vladimir",Reds,Elbow Tommy John,1,1,0,186,60-Day IL
+2023,"Overton, Connor",Reds,Elbow,1,1,0,170,60-Day IL
+2023,"Lodolo, Nick",Reds,Calf,1,1,0,141,60-Day IL
+2023,"Greene, Hunter",Reds,Hip; COVID 19,2,1,1,73,60-Day IL; 7-Day IL
+2023,"Lively, Ben",Reds,Pectoral; Pectoral; COVID 19,3,0,3,52,15-Day IL; 15-Day IL; 7-Day IL
+2023,"Williamson, Brandon",Reds,COVID 19,1,0,1,10,7-Day IL
+2023,"Means, John",Orioles,Elbow Tommy John,1,1,0,166,60-Day IL
+2023,"Bradish, Kyle",Orioles,Foot,1,0,1,14,15-Day IL
+2023,"Rodriguez, Chris",Angels,Shoulder,1,1,0,186,60-Day IL
+2023,"Anderson, Tyler",Angels,Knee,1,0,1,8,15-Day IL
+2023,"Barria, Jaime",Angels,Hamstring,1,0,1,16,15-Day IL
+2023,"Sandoval, Patrick",Angels,Oblique,1,0,1,6,15-Day IL
+2023,"Suarez, Ranger",Phillies,Arm; Hamstring,2,0,2,57,15-Day IL; 15-Day IL
+2023,"Sanchez, Cristopher",Phillies,Arm,1,0,1,23,15-Day IL
+2023,"Crochet, Garrett",White Sox,Elbow Tommy John; Shoulder,2,0,2,139,15-Day IL; 15-Day IL
+2023,"Scholtens, Jesse",White Sox,Calf,1,0,1,8,15-Day IL
+2023,"Mlodzinski, Carmen",Pirates,Elbow,1,0,1,20,15-Day IL
+2024,"deGrom, Jacob",Rangers,Elbow,1,1,0,169,60-Day IL
+2024,"Scherzer, Max",Rangers,Back; Shoulder; Hamstring,3,1,2,141,15-Day IL -> 60-Day IL; 15-Day IL; 15-Day IL
+2024,"Mahle, Tyler",Rangers,Elbow Tommy John; Shoulder,2,2,0,172,60-Day IL; 15-Day IL -> 60-Day IL
+2024,"Gray, Jon",Rangers,Groin; Groin; Foot,3,1,2,66,15-Day IL; 15-Day IL; 15-Day IL -> 60-Day IL
+2024,"Eovaldi, Nathan",Rangers,Groin,1,0,1,25,15-Day IL
+2024,"Bradford, Cody",Rangers,Back,1,1,0,109,15-Day IL -> 60-Day IL
+2024,"Lorenzen, Michael",Rangers / Royals,Undisclosed; Hamstring,2,0,2,46,15-Day IL; 15-Day IL
+2024,"Verlander, Justin",Astros,Shoulder; Neck,2,0,2,88,15-Day IL; 15-Day IL
+2024,"McCullers, Lance",Astros,Elbow,1,1,0,186,60-Day IL
+2024,"Javier, Cristian",Astros,Neck; Arm,2,1,1,152,15-Day IL; 15-Day IL -> 60-Day IL
+2024,"Garcia, Luis",Astros,Elbow Tommy John,1,1,0,186,15-Day IL -> 60-Day IL
+2024,"Valdez, Framber",Astros,Elbow,1,0,1,21,15-Day IL
+2024,"Bloss, Jake",Astros,Shoulder,1,0,1,19,15-Day IL
+2024,"Ray, Robbie",Giants,Arm; Hamstring,2,1,1,153,60-Day IL; 15-Day IL
+2024,"Cobb, Alex",Giants / Guardians,Elbow; Elbow; Finger; Finger,4,2,2,170,15-Day IL -> 60-Day IL; 60-Day IL; 15-Day IL; 15-Day IL
+2024,"Snell, Blake",Giants,Hip; Groin,2,0,2,65,15-Day IL; 15-Day IL
+2024,"Harrison, Kyle",Giants,Ankle; Shoulder,2,0,2,49,15-Day IL; 15-Day IL
+2024,"Gonsolin, Tony",Dodgers,Elbow,1,1,0,186,60-Day IL
+2024,"Glasnow, Tyler",Dodgers,Back; Elbow,2,1,1,66,15-Day IL; 15-Day IL -> 60-Day IL
+2024,"Buehler, Walker",Dodgers,Elbow Tommy John; Hip,2,0,2,95,15-Day IL; 15-Day IL
+2024,"Kershaw, Clayton",Dodgers,Shoulder; Toe,2,1,1,149,60-Day IL; 15-Day IL
+2024,"Yamamoto, Yoshinobu",Dodgers,Shoulder,1,1,0,86,15-Day IL -> 60-Day IL
+2024,"May, Dustin",Dodgers,Elbow,1,1,0,186,60-Day IL
+2024,"Sheehan, Emmet",Dodgers,Arm,1,1,0,186,15-Day IL -> 60-Day IL
+2024,"Ryan, River",Dodgers,Arm,1,1,0,50,15-Day IL -> 60-Day IL
+2024,"Stone, Gavin",Dodgers,Shoulder,1,1,0,24,15-Day IL -> 60-Day IL
+2024,"Giolito, Lucas",Red Sox,Elbow,1,1,0,186,60-Day IL
+2024,"Pivetta, Nick",Red Sox,Arm,1,0,1,32,15-Day IL
+2024,"Paxton, James",Red Sox,Calf,1,1,0,49,15-Day IL -> 60-Day IL
+2024,"Mata, Bryan",Red Sox,Hamstring,1,1,0,186,15-Day IL -> 60-Day IL
+2024,"Bello, Brayan",Red Sox,Arm,1,0,1,21,15-Day IL
+2024,"Rodriguez, Eduardo",Diamondbacks,Arm,1,1,0,131,15-Day IL -> 60-Day IL
+2024,"Kelly, Merrill",Diamondbacks,Shoulder,1,1,0,113,15-Day IL -> 60-Day IL
+2024,"Montgomery, Jordan",Diamondbacks,Knee,1,0,1,24,15-Day IL
+2024,"Gallen, Zac",Diamondbacks,Hamstring,1,0,1,29,15-Day IL
+2024,"Walston, Blake",Diamondbacks,Elbow,1,0,1,67,15-Day IL
+2024,"Nelson, Ryne",Diamondbacks,Elbow; Shoulder,2,0,2,31,15-Day IL; 15-Day IL
+2024,"Cole, Gerrit",Yankees,Elbow,1,1,0,83,60-Day IL
+2024,"Schmidt, Clarke",Yankees,Arm,1,1,0,103,15-Day IL -> 60-Day IL
+2024,"Poteet, Cody",Yankees,Arm,1,1,0,97,15-Day IL -> 60-Day IL
+2024,"Cortes, Nestor",Yankees,Elbow,1,0,1,8,15-Day IL
+2024,"Gil, Luis",Yankees,Back,1,0,1,15,15-Day IL
+2024,"Márquez, Germán",Rockies,Elbow Tommy John; Elbow,2,2,0,181,60-Day IL; 15-Day IL -> 60-Day IL
+2024,"Freeland, Kyle",Rockies,Elbow,1,1,0,68,15-Day IL -> 60-Day IL
+2024,"Quantrill, Cal",Rockies,Arm,1,0,1,17,15-Day IL
+2024,"Hudson, Dakota",Rockies,Elbow,1,1,0,50,15-Day IL -> 60-Day IL
+2024,"Rogers, Josh",Rockies,Shoulder,1,0,1,30,15-Day IL
+2024,"Feltner, Ryan",Rockies,Shoulder,1,0,1,18,15-Day IL
+2024,"Musgrove, Joe",Padres,Elbow; Elbow,2,1,1,91,15-Day IL; 15-Day IL -> 60-Day IL
+2024,"Darvish, Yu",Padres,Neck; Groin; Groin,3,0,3,64,15-Day IL; 15-Day IL; 15-Day IL
+2024,"Patino, Luis",Padres,Elbow,1,1,0,186,10-Day IL -> 60-Day IL
+2024,"Otto, Glenn",Padres,Shoulder,1,0,1,89,15-Day IL
+2024,"Kolek, Stephen",Padres,Arm,1,1,0,61,15-Day IL -> 60-Day IL
+2024,"Bieber, Shane",Guardians,Elbow,1,1,0,180,15-Day IL -> 60-Day IL
+2024,"Williams, Gavin",Guardians,Elbow,1,1,0,94,15-Day IL -> 60-Day IL
+2024,"Boyd, Matthew",Guardians,Elbow Tommy John,1,0,1,45,15-Day IL
+2024,"Lively, Ben",Guardians,Illness,1,0,1,20,15-Day IL
+2024,"Alcantara, Sandy",Marlins,Elbow Tommy John,1,1,0,186,60-Day IL
+2024,"Luzardo, Jesús",Marlins,Elbow; Back,2,1,1,121,15-Day IL; 60-Day IL
+2024,"Pérez, Eury",Marlins,Elbow / Elbow Tommy John,1,1,0,186,15-Day IL -> 60-Day IL
+2024,"Garrett, Braxton",Marlins,Shoulder; Forearm,2,1,1,143,15-Day IL; 10-Day IL -> 60-Day IL
+2024,"Sanchez, Sixto",Marlins,Shoulder,1,1,0,121,15-Day IL -> 60-Day IL
+2024,"Weathers, Ryan",Marlins,Finger,1,1,0,102,15-Day IL -> 60-Day IL
+2024,"Cabrera, Edward",Marlins,Shoulder; Shoulder,2,1,1,78,15-Day IL; 60-Day IL
+2024,"Meyer, Max",Marlins,Shoulder,1,0,1,26,15-Day IL
+2024,"DeSclafani, Anthony",Twins,Arm,1,1,0,186,60-Day IL
+2024,"Paddack, Chris",Twins,Arm; Forearm,2,1,1,91,15-Day IL; 15-Day IL -> 60-Day IL
+2024,"Winder, Josh",Twins,Shoulder,1,1,0,60,60-Day IL
+2024,"Ryan, Joe",Twins,Shoulder,1,1,0,53,15-Day IL -> 60-Day IL
+2024,"Springs, Jeffrey",Rays,Elbow; Elbow,2,1,1,147,60-Day IL; 15-Day IL
+2024,"McClanahan, Shane",Rays,Elbow Tommy John,1,1,0,186,60-Day IL
+2024,"Rasmussen, Drew",Rays,Arm,1,1,0,132,60-Day IL
+2024,"Eflin, Zach",Rays / Orioles,Back; Shoulder,2,0,2,32,15-Day IL; 15-Day IL
+2024,"Baz, Shane",Rays,Elbow Tommy John,1,0,1,56,15-Day IL
+2024,"Pepiot, Ryan",Rays,Leg; Knee,2,0,2,44,15-Day IL; 15-Day IL
+2024,"Bradley, Taj",Rays,Pectoral,1,0,1,41,15-Day IL
+2024,"Littell, Zack",Rays,Shoulder,1,0,1,17,15-Day IL
+2024,"Gonzales, Marco",Pirates,Arm; Arm,2,2,0,138,15-Day IL -> 60-Day IL; 60-Day IL
+2024,"Pérez, Martín",Pirates,Groin,1,0,1,32,15-Day IL
+2024,"Jones, Jared",Pirates,Back,1,0,1,54,15-Day IL
+2024,"Mlodzinski, Carmen",Pirates,Arm; Shoulder,2,0,2,41,15-Day IL; 15-Day IL
+2024,"Priester, Quinn",Pirates,Ribs,1,0,1,36,15-Day IL
+2024,"Miley, Wade",Brewers,Shoulder; Elbow,2,1,1,177,15-Day IL; 15-Day IL -> 60-Day IL
+2024,"Woodruff, Brandon",Brewers,Elbow Tommy John,1,1,0,186,60-Day IL
+2024,"Gasser, Robert",Brewers,Arm,1,1,0,120,15-Day IL -> 60-Day IL
+2024,"Walker, Taijuan",Phillies,Shoulder; Finger,2,0,2,82,15-Day IL; 15-Day IL
+2024,"Suarez, Ranger",Phillies,Back,1,0,1,31,15-Day IL
+2024,"Wood, Alex",Athletics,Shoulder,1,1,0,140,15-Day IL -> 60-Day IL
+2024,"Tarnok, Freddy",Athletics,Hip,1,1,0,65,15-Day IL -> 60-Day IL
+2024,"Boyle, Joe",Athletics,Back,1,0,1,30,15-Day IL
+2024,"Taillon, Jameson",Cubs,Back,1,0,1,21,15-Day IL
+2024,"Hendricks, Kyle",Cubs,Back,1,0,1,19,15-Day IL
+2024,"Steele, Justin",Cubs,Hamstring; Elbow,2,0,2,55,15-Day IL; 15-Day IL
+2024,"Wicks, Jordan",Cubs,Arm; Oblique; Oblique,3,1,2,130,15-Day IL; 60-Day IL; 15-Day IL
+2024,"Wesneski, Hayden",Cubs,Arm,1,0,1,62,15-Day IL
+2024,"Wright, Kyle",Royals,Shoulder,1,1,0,186,60-Day IL
+2024,"Wacha, Michael",Royals,Foot,1,0,1,20,15-Day IL
+2024,"Bubic, Kris",Royals,Elbow Tommy John,1,1,0,100,60-Day IL
+2024,"Marsh, Alec",Royals,Elbow,1,0,1,15,15-Day IL
+2024,"McArthur, James",Royals,Elbow,1,0,1,13,15-Day IL
+2024,"Means, John",Orioles,Forearm; Forearm / Elbow Tommy John,2,1,1,164,15-Day IL; 15-Day IL -> 60-Day IL
+2024,"Bradish, Kyle",Orioles,Elbow; Elbow,2,1,1,142,15-Day IL; 15-Day IL -> 60-Day IL
+2024,"Rodriguez, Grayson",Orioles,Shoulder; Back,2,0,2,75,15-Day IL; 15-Day IL
+2024,"Kremer, Dean",Orioles,Arm,1,0,1,43,15-Day IL
+2024,"Lynn, Lance",Cardinals,Knee; Knee,2,0,2,54,15-Day IL; 15-Day IL
+2024,"Gray, Sonny",Cardinals,Hamstring; Arm,2,0,2,23,15-Day IL; 15-Day IL
+2024,"Strasburg, Stephen",Nationals,Elbow,1,1,0,9,60-Day IL
+2024,"Cavalli, Cade",Nationals,Elbow Tommy John,1,1,0,186,60-Day IL
+2024,"Gray, Josiah",Nationals,Elbow,1,1,0,174,15-Day IL -> 60-Day IL
+2024,"Adon, Joan",Nationals,Biceps,1,1,0,36,15-Day IL -> 60-Day IL
+2024,"Fried, Max",Braves,Arm,1,0,1,17,15-Day IL
+2024,"Strider, Spencer",Braves,Elbow,1,1,0,176,15-Day IL -> 60-Day IL
+2024,"Ynoa, Huascar",Braves,Elbow,1,1,0,106,60-Day IL
+2024,"Smith-Shawver, AJ",Braves,Oblique,1,0,1,46,15-Day IL
+2024,"Waldrep, Hurston",Braves,Elbow,1,0,1,42,15-Day IL
+2024,"Sandoval, Patrick",Angels,Elbow,1,1,0,100,15-Day IL -> 60-Day IL
+2024,"Soriano, Jose",Angels,Abdominal; Arm,2,1,1,59,15-Day IL; 15-Day IL -> 60-Day IL
+2024,"Aldegheri, Samuel",Angels,Finger,1,0,1,16,15-Day IL
+2024,"Montas, Frankie",Reds,Arm,1,0,1,15,15-Day IL
+2024,"Williamson, Brandon",Reds,Shoulder; Elbow,2,2,0,169,15-Day IL -> 60-Day IL; 60-Day IL
+2024,"Greene, Hunter",Reds,Elbow,1,0,1,39,15-Day IL
+2024,"Lodolo, Nick",Reds,Leg; Groin; Finger; Finger,4,0,4,83,15-Day IL; 15-Day IL; 15-Day IL; 15-Day IL
+2024,"Abbott, Andrew",Reds,Shoulder,1,0,1,41,15-Day IL
+2024,"Aguiar, Julian",Reds,Elbow,1,0,1,9,15-Day IL
+2024,"Castillo, Luis",Mariners,Hamstring,1,0,1,21,15-Day IL
+2024,"Woo, Bryan",Mariners,Elbow; Hamstring,2,0,2,60,15-Day IL; 15-Day IL
+2024,"Bolton, Cody",Mariners,Illness,1,0,1,15,15-Day IL
+2024,"Miller, Bryce",Mariners,Finger,1,0,1,2,15-Day IL
+2024,"Soroka, Michael",White Sox,Shoulder,1,0,1,67,15-Day IL
+2024,"Scholtens, Jesse",White Sox,Elbow,1,1,0,186,60-Day IL
+2024,"Drohan, Shane",White Sox,Shoulder,1,1,0,73,60-Day IL
+2024,"Thorpe, Drew",White Sox,Arm,1,0,1,60,15-Day IL
+2024,"Bush, Ky",White Sox,Unspecified,1,0,1,16,15-Day IL
+2024,"Gipson-Long, Sawyer",Tigers,Groin,1,1,0,186,15-Day IL -> 60-Day IL
+2024,"Mize, Casey",Tigers,Hamstring,1,1,0,58,60-Day IL
+2024,"Olson, Reese",Tigers,Shoulder,1,0,1,57,15-Day IL
+2024,"Peterson, David",Mets,Hip,1,1,0,62,60-Day IL
+2024,"Scott, Christian",Mets,Elbow,1,0,1,70,15-Day IL
+2024,"Megill, Tylor",Mets,Shoulder,1,0,1,49,15-Day IL
+2024,"Manoah, Alek",Blue Jays,Shoulder; Elbow,2,1,1,161,15-Day IL; 15-Day IL -> 60-Day IL
+2024,"Francis, Bowden",Blue Jays,Arm,1,0,1,40,15-Day IL
+2025,"Cole, Gerrit",Yankees,Elbow Tommy John,1,1,0,186,60-Day IL
+2025,"Stroman, Marcus",Yankees,Knee,1,0,1,78,15-Day IL
+2025,"Schmidt, Clarke",Yankees,Shoulder; Arm,2,1,1,107,15-Day IL; 15-Day IL -> 60-Day IL
+2025,"Gil, Luis",Yankees,Back,1,1,0,129,60-Day IL
+2025,"Burnes, Corbin",Diamondbacks,Elbow,1,1,0,119,15-Day IL -> 60-Day IL
+2025,"Montgomery, Jordan",Diamondbacks / Brewers,Elbow Tommy John; Elbow Tommy John,2,2,0,185,60-Day IL; 60-Day IL
+2025,"Rodriguez, Eduardo",Diamondbacks,Shoulder,1,0,1,22,15-Day IL
+2025,"Walston, Blake",Diamondbacks,Elbow Tommy John,1,1,0,186,60-Day IL
+2025,"Mena, Cristian",Diamondbacks,Shoulder,1,1,0,114,15-Day IL -> 60-Day IL
+2025,"Henry, Tommy",Diamondbacks,Elbow Tommy John,1,1,0,85,60-Day IL
+2025,"DeSclafani, Anthony",Diamondbacks,Thumb,1,0,1,25,15-Day IL
+2025,"Snell, Blake",Dodgers,Shoulder,1,1,0,121,15-Day IL -> 60-Day IL
+2025,"Glasnow, Tyler",Dodgers,Shoulder,1,1,0,72,15-Day IL -> 60-Day IL
+2025,"Gonsolin, Tony",Dodgers,Back; Elbow,2,1,1,148,15-Day IL; 15-Day IL -> 60-Day IL
+2025,"Kershaw, Clayton",Dodgers,Toe,1,1,0,51,60-Day IL
+2025,"Stone, Gavin",Dodgers,Shoulder,1,1,0,186,60-Day IL
+2025,"Ryan, River",Dodgers,Elbow Tommy John,1,1,0,186,60-Day IL
+2025,"Sheehan, Emmet",Dodgers,Elbow,1,1,0,83,60-Day IL
+2025,"Musgrove, Joe",Padres,Elbow Tommy John,1,1,0,186,60-Day IL
+2025,"Darvish, Yu",Padres,Elbow,1,1,0,102,15-Day IL -> 60-Day IL
+2025,"Cortes, Nestor",Padres / Brewers,Biceps; Elbow,2,1,1,146,15-Day IL; 60-Day IL
+2025,"King, Michael",Padres,Shoulder; Knee,2,1,1,108,15-Day IL -> 60-Day IL; 15-Day IL
+2025,"Bergert, Ryan",Padres / Royals,Arm; Elbow,2,0,2,27,15-Day IL; 15-Day IL
+2025,"Manaea, Sean",Mets,Oblique,1,1,0,108,10-Day IL -> 60-Day IL
+2025,"Montas, Frankie",Mets,Back; Elbow,2,1,1,127,15-Day IL -> 60-Day IL; 15-Day IL
+2025,"Megill, Tylor",Mets,Elbow,1,1,0,106,15-Day IL -> 60-Day IL
+2025,"Scott, Christian",Mets,Elbow Tommy John,1,1,0,186,60-Day IL
+2025,"Gray, Jon",Rangers,Arm; Neck,2,2,0,161,60-Day IL; 15-Day IL -> 60-Day IL
+2025,"Mahle, Tyler",Rangers,Shoulder,1,1,0,99,15-Day IL -> 60-Day IL
+2025,"Eovaldi, Nathan",Rangers,Elbow; Shoulder,2,1,1,65,15-Day IL; 15-Day IL -> 60-Day IL
+2025,"Bradford, Cody",Rangers,Elbow,1,1,0,186,15-Day IL -> 60-Day IL
+2025,"Rocker, Kumar",Rangers,Shoulder,1,0,1,41,15-Day IL
+2025,"Leiter, Jack",Rangers,Finger,1,0,1,25,15-Day IL
+2025,"Nola, Aaron",Phillies,Ankle,1,1,0,94,10-Day IL -> 60-Day IL
+2025,"Wheeler, Zack",Phillies,Illness,1,1,0,43,15-Day IL -> 60-Day IL
+2025,"Suarez, Ranger",Phillies,Back,1,0,1,37,15-Day IL
+2025,"McCullers, Lance",Astros,Elbow; Foot; Finger; Hand,4,0,4,101,15-Day IL; 15-Day IL; 10-Day IL; 15-Day IL
+2025,"Javier, Cristian",Astros,Elbow Tommy John,1,1,0,137,15-Day IL -> 60-Day IL
+2025,"Garcia, Luis",Astros,Elbow; Elbow,2,2,0,177,15-Day IL -> 60-Day IL; 60-Day IL
+2025,"Arrighetti, Spencer",Astros,Thumb; Elbow,2,1,1,150,15-Day IL -> 60-Day IL; 15-Day IL
+2025,"Wesneski, Hayden",Astros,Elbow,1,1,0,145,15-Day IL -> 60-Day IL
+2025,"Blanco, Ronel",Astros,Elbow,1,1,0,132,15-Day IL -> 60-Day IL
+2025,"Walter, Brandon",Astros,Elbow,1,1,0,67,15-Day IL -> 60-Day IL
+2025,"Taillon, Jameson",Cubs,Calf; Groin,2,0,2,65,15-Day IL; 15-Day IL
+2025,"Steele, Justin",Cubs,Elbow,1,1,0,174,15-Day IL -> 60-Day IL
+2025,"Imanaga, Shota",Cubs,Hamstring,1,0,1,52,15-Day IL
+2025,"Soroka, Michael",Cubs / Nationals,Shoulder; Biceps,2,0,2,77,15-Day IL; 15-Day IL
+2025,"Horton, Cade",Cubs,Ribs,1,0,1,4,15-Day IL
+2025,"Woodruff, Brandon",Brewers,Elbow Tommy John; Back,2,1,1,112,15-Day IL -> 60-Day IL; 15-Day IL
+2025,"Ashby, Aaron",Brewers,Oblique,1,0,1,57,15-Day IL
+2025,"Gasser, Robert",Brewers,Elbow Tommy John,1,1,0,156,60-Day IL
+2025,"Quintana, Jose",Brewers,Shoulder; Calf,2,0,2,35,15-Day IL; 15-Day IL
+2025,"Henderson, Logan",Brewers,Elbow,1,1,0,56,15-Day IL -> 60-Day IL
+2025,"Misiorowski, Jacob",Brewers,Leg,1,0,1,15,15-Day IL
+2025,"Cobb, Alex",Tigers,Hip,1,1,0,186,15-Day IL -> 60-Day IL
+2025,"Madden, Ty",Tigers,Shoulder; Shoulder,1,1,1,186,15-Day IL; 60-Day IL
+2025,"Gipson-Long, Sawyer",Tigers,Elbow Tommy John; Neck; Neck,3,1,2,131,60-Day IL; 15-Day IL; 15-Day IL
+2025,"Jobe, Jackson",Tigers,Arm,1,1,0,123,15-Day IL -> 60-Day IL
+2025,"Olson, Reese",Tigers,Finger; Shoulder,2,1,1,110,10-Day IL; 60-Day IL
+2025,"Mize, Casey",Tigers,Hamstring,1,0,1,15,15-Day IL
+2025,"Sandoval, Patrick",Red Sox,Elbow,1,1,0,186,60-Day IL
+2025,"Giolito, Lucas",Red Sox,Hamstring,1,0,1,34,15-Day IL
+2025,"Houck, Tanner",Red Sox,Arm,1,1,0,139,15-Day IL -> 60-Day IL
+2025,"Crawford, Kutter",Red Sox,Knee,1,1,0,186,15-Day IL -> 60-Day IL
+2025,"Buehler, Walker",Red Sox,Shoulder,1,0,1,21,15-Day IL
+2025,"Bello, Brayan",Red Sox,Shoulder,1,0,1,26,15-Day IL
+2025,"Fitts, Richard",Red Sox,Pectoral; Arm,2,0,2,78,15-Day IL; 15-Day IL
+2025,"May, Dustin",Red Sox,Elbow,1,0,1,23,15-Day IL
+2025,"Eflin, Zach",Orioles,Back; Back; Back,3,1,2,119,15-Day IL; 15-Day IL; 15-Day IL -> 60-Day IL
+2025,"Bradish, Kyle",Orioles,Elbow Tommy John,1,1,0,152,60-Day IL
+2025,"Rodriguez, Grayson",Orioles,Elbow,1,1,0,186,15-Day IL -> 60-Day IL
+2025,"Rogers, Trevor",Orioles,Knee,1,0,1,45,15-Day IL
+2025,"Poteet, Cody",Orioles,Shoulder,1,1,0,131,15-Day IL -> 60-Day IL
+2025,"Povich, Cade",Orioles,Hip,1,0,1,49,15-Day IL
+2025,"Young, Brandon",Orioles,Hamstring,1,1,0,38,15-Day IL -> 60-Day IL
+2025,"López, Pablo",Twins,Hamstring; Shoulder; Arm,3,1,2,118,15-Day IL; 15-Day IL -> 60-Day IL; 15-Day IL
+2025,"Ober, Bailey",Twins,Hip,1,0,1,34,15-Day IL
+2025,"Festa, David",Twins,Shoulder,1,0,1,69,15-Day IL
+2025,"Matthews, Zebby",Twins,Shoulder,1,0,1,44,15-Day IL
+2025,"Scherzer, Max",Blue Jays,Thumb,1,1,0,87,15-Day IL -> 60-Day IL
+2025,"Manoah, Alek",Blue Jays,Elbow,1,1,0,168,60-Day IL
+2025,"Bassitt, Chris",Blue Jays,Back,1,0,1,10,15-Day IL
+2025,"Francis, Bowden",Blue Jays,Shoulder,1,1,0,106,15-Day IL -> 60-Day IL
+2025,"Berríos, José",Blue Jays,Elbow,1,0,1,4,15-Day IL
+2025,"Sale, Chris",Braves,Ribs,1,1,0,72,15-Day IL -> 60-Day IL
+2025,"Strider, Spencer",Braves,Elbow; Hamstring,2,0,2,51,15-Day IL; 15-Day IL
+2025,"Smith-Shawver, AJ",Braves,Elbow,1,1,0,123,60-Day IL
+2025,"Schwellenbach, Spencer",Braves,Elbow,1,1,0,92,15-Day IL -> 60-Day IL
+2025,"Holmes, Grant",Braves,Elbow,1,1,0,64,60-Day IL
+2025,"Bieber, Shane",Guardians,Elbow Tommy John,1,1,0,148,15-Day IL -> 60-Day IL
+2025,"Lively, Ben",Guardians,Arm,1,1,0,139,15-Day IL -> 60-Day IL
+2025,"Means, John",Guardians,Elbow Tommy John,1,1,0,186,15-Day IL -> 60-Day IL
+2025,"Lugo, Seth",Royals,Finger; Back,2,0,2,44,15-Day IL; 15-Day IL
+2025,"Lorenzen, Michael",Royals,Oblique,1,0,1,36,15-Day IL
+2025,"Bubic, Kris",Royals,Shoulder,1,1,0,64,15-Day IL -> 60-Day IL
+2025,"Wright, Kyle",Royals,Shoulder,1,0,1,88,15-Day IL
+2025,"Marsh, Alec",Royals,Shoulder,1,1,0,186,15-Day IL -> 60-Day IL
+2025,"McArthur, James",Royals,Elbow,1,1,0,186,15-Day IL -> 60-Day IL
+2025,"Wacha, Michael",Royals,Concussion,1,0,1,8,7-Day IL
+2025,"Ragans, Cole",Royals,Groin; Shoulder,2,1,1,120,15-Day IL; 60-Day IL
+2025,"Gomber, Austin",Rockies,Shoulder,1,1,0,80,15-Day IL -> 60-Day IL
+2025,"Márquez, Germán",Rockies,Biceps,1,0,1,39,15-Day IL
+2025,"Freeland, Kyle",Rockies,Back,1,0,1,15,15-Day IL
+2025,"Feltner, Ryan",Rockies,Back,1,1,0,66,15-Day IL -> 60-Day IL
+2025,"Dollander, Chase",Rockies,Arm; Knee,2,0,2,34,15-Day IL; 15-Day IL
+2025,"Greene, Hunter",Reds,Groin; Groin,2,0,2,85,15-Day IL; 15-Day IL
+2025,"Miley, Wade",Reds,Arm,1,1,0,104,15-Day IL -> 60-Day IL
+2025,"Williamson, Brandon",Reds,Elbow Tommy John,1,1,0,186,60-Day IL
+2025,"Aguiar, Julian",Reds,Elbow Tommy John,1,1,0,186,60-Day IL
+2025,"Lowder, Rhett",Reds,Arm,1,1,0,186,15-Day IL -> 60-Day IL
+2025,"Lodolo, Nick",Reds,Finger,1,0,1,22,15-Day IL
+2025,"Burns, Chase",Reds,Arm,1,0,1,30,15-Day IL
+2025,"Abbott, Andrew",Reds,Shoulder,1,0,1,16,15-Day IL
+2025,"Pérez, Martín",White Sox,Elbow; Shoulder,2,1,1,127,15-Day IL -> 60-Day IL; 15-Day IL
+2025,"Thorpe, Drew",White Sox,Elbow Tommy John,1,1,0,186,60-Day IL
+2025,"Bush, Ky",White Sox,Elbow,1,1,0,186,60-Day IL
+2025,"Scholtens, Jesse",White Sox,Elbow Tommy John,1,1,0,128,60-Day IL
+2025,"Martin, Davis",White Sox,Arm,1,0,1,35,15-Day IL
+2025,"Cannon, Jonathan",White Sox,Back,1,0,1,26,15-Day IL
+2025,"Smith, Shane",White Sox,Ankle,1,0,1,16,15-Day IL
+2025,"Gray, Josiah",Nationals,Elbow Tommy John,1,1,0,186,60-Day IL
+2025,"Herz, DJ",Nationals,Elbow,1,1,0,186,60-Day IL
+2025,"Gore, MacKenzie",Nationals,Shoulder; Ankle,2,0,2,21,15-Day IL; 15-Day IL
+2025,"Cavalli, Cade",Nationals,Elbow Tommy John,1,0,1,45,15-Day IL
+2025,"Gilbert, Logan",Mariners,Elbow,1,0,1,51,15-Day IL
+2025,"Kirby, George",Mariners,Shoulder,1,0,1,56,15-Day IL
+2025,"Miller, Bryce",Mariners,Elbow; Elbow,2,0,2,92,15-Day IL; 15-Day IL
+2025,"Evans, Logan",Mariners,Elbow,1,0,1,43,15-Day IL
+2025,"McClanahan, Shane",Rays,Arm,1,1,0,186,15-Day IL -> 60-Day IL
+2025,"Garrett, Braxton",Marlins,Elbow,1,1,0,186,60-Day IL
+2025,"Weathers, Ryan",Marlins,Arm; Shoulder,2,1,1,142,15-Day IL; 60-Day IL
+2025,"Meyer, Max",Marlins,Hip,1,1,0,118,15-Day IL -> 60-Day IL
+2025,"Cabrera, Edward",Marlins,Finger; Elbow,2,0,2,37,15-Day IL; 15-Day IL
+2025,"Pérez, Eury",Marlins,Elbow Tommy John,1,1,0,74,60-Day IL
+2025,"Gusto, Ryan",Marlins,Shoulder,1,0,1,32,15-Day IL
+2025,"Tarnok, Freddy",Marlins,Ankle,1,0,1,16,15-Day IL
+2025,"Junk, Janson",Marlins,Neck,1,0,1,15,15-Day IL
+2025,"Severino, Luis",Athletics,Oblique,1,0,1,26,15-Day IL
+2025,"Hoglund, Gunnar",Athletics,Hip,1,1,0,120,15-Day IL -> 60-Day IL
+2025,"Ginn, J.T.",Athletics,Elbow; Quad,2,0,2,51,15-Day IL; 15-Day IL
+2025,"Perkins, Jack",Athletics,Shoulder,1,0,1,38,15-Day IL
+2025,"Lopez, Jacob",Athletics,Elbow,1,0,1,35,15-Day IL
+2025,"Verlander, Justin",Giants,Pectoral,1,0,1,30,15-Day IL
+2025,"Roupp, Landen",Giants,Elbow; Knee,2,0,2,62,15-Day IL; 15-Day IL
+2025,"Whisenhunt, Carson",Giants,Back,1,0,1,32,15-Day IL
+2025,"Anderson, Tyler",Angels,Oblique,1,0,1,31,15-Day IL
+2025,"Detmers, Reid",Angels,Elbow,1,1,0,18,60-Day IL
+2025,"Soriano, Jose",Angels,Arm,1,0,1,11,15-Day IL
+2025,"Jones, Jared",Pirates,Elbow,1,1,0,186,15-Day IL -> 60-Day IL
+2025,"Thompson, Zack",Cardinals,Back,1,1,0,186,15-Day IL -> 60-Day IL
+2026,"Berríos, José",Blue Jays,Elbow,1,1,0,187,15-Day IL -> 60-Day IL
+2026,"Bieber, Shane",Blue Jays,Elbow; Shoulder,2,1,1,127,15-Day IL -> 60-Day IL; 15-Day IL
+2026,"Ponce, Cody",Blue Jays,Knee ACL,1,1,0,181,15-Day IL -> 60-Day IL
+2026,"Cease, Dylan",Blue Jays,Hamstring; Shoulder,2,0,2,23,15-Day IL; 15-Day IL
+2026,"Taillon, Jameson",Blue Jays / Cubs,Arm; Elbow; Hamstring,3,0,3,90,15-Day IL; 15-Day IL; 15-Day IL
+2026,"Scherzer, Max",Blue Jays,Arm; Back,2,0,2,89,15-Day IL; 15-Day IL
+2026,"Francis, Bowden",Blue Jays,Elbow Tommy John,1,1,0,187,60-Day IL
+2026,"Corbin, Patrick",Blue Jays,Shoulder,1,1,0,68,15-Day IL -> 60-Day IL
+2026,"Yesavage, Trey",Blue Jays,Shoulder; Knee,2,0,2,82,15-Day IL; 15-Day IL
+2026,"Arrighetti, Spencer",Blue Jays / Astros,Foot; Foot,2,0,2,26,15-Day IL; 15-Day IL
+2026,"Bloss, Jake",Blue Jays,Shoulder,1,1,0,79,60-Day IL
+2026,"Burnes, Corbin",Diamondbacks,Elbow Tommy John; Shoulder,2,1,1,173,60-Day IL; 15-Day IL
+2026,"Gallen, Zac",Diamondbacks,Elbow,1,1,0,62,15-Day IL -> 60-Day IL
+2026,"Soroka, Michael",Diamondbacks,Glute; Shoulder,2,0,2,68,15-Day IL; 15-Day IL
+2026,"Kelly, Merrill",Diamondbacks,Back,1,0,1,20,15-Day IL
+2026,"Nelson, Ryne",Diamondbacks,Elbow,1,1,0,92,15-Day IL -> 60-Day IL
+2026,"Mena, Cristian",Diamondbacks,Shoulder,1,1,0,187,60-Day IL
+2026,"Walston, Blake",Diamondbacks,Elbow Tommy John,1,1,0,160,60-Day IL
+2026,"Snell, Blake",Dodgers,Shoulder; Elbow,2,1,1,133,15-Day IL; 15-Day IL -> 60-Day IL
+2026,"Glasnow, Tyler",Dodgers,Back,1,1,0,109,15-Day IL -> 60-Day IL
+2026,"Stone, Gavin",Dodgers,Shoulder,1,1,0,187,15-Day IL -> 60-Day IL
+2026,"Knack, Landon",Dodgers,Oblique,1,1,0,108,60-Day IL
+2026,"Lauer, Eric",Dodgers,Elbow,1,1,0,26,15-Day IL -> 60-Day IL
+2026,"Crochet, Garrett",Red Sox,Shoulder,1,1,0,155,15-Day IL -> 60-Day IL
+2026,"Sandoval, Patrick",Red Sox,Elbow,1,1,0,103,15-Day IL -> 60-Day IL
+2026,"Houck, Tanner",Red Sox,Elbow Tommy John,1,1,0,187,60-Day IL
+2026,"Crawford, Kutter",Red Sox,Wrist,1,1,0,187,15-Day IL -> 60-Day IL
+2026,"Gray, Sonny",Red Sox,Hamstring,1,0,1,14,15-Day IL
+2026,"Suarez, Ranger",Red Sox,Groin,1,0,1,21,15-Day IL
+2026,"Early, Connelly",Red Sox / Nationals,Elbow; Elbow,2,1,1,86,15-Day IL; 15-Day IL -> 60-Day IL
+2026,"Musgrove, Joe",Padres,Elbow Tommy John,1,1,0,188,15-Day IL -> 60-Day IL
+2026,"Pivetta, Nick",Padres,Elbow,1,1,0,147,15-Day IL -> 60-Day IL
+2026,"Giolito, Lucas",Padres,Elbow,1,1,0,98,15-Day IL -> 60-Day IL
+2026,"Márquez, Germán",Padres,Forearm,1,0,1,61,15-Day IL
+2026,"Vasquez, Randy",Padres,Ankle,1,0,1,16,15-Day IL
+2026,"Mize, Casey",Padres / Tigers,Ankle; Groin; Groin,3,0,3,39,15-Day IL; 15-Day IL; 15-Day IL
+2026,"Rodon, Carlos",Yankees,Elbow; Elbow,2,0,2,95,15-Day IL; 15-Day IL
+2026,"Cole, Gerrit",Yankees,Elbow Tommy John,1,0,1,58,15-Day IL
+2026,"Fried, Max",Yankees,Elbow; Elbow,2,0,2,85,15-Day IL; 15-Day IL
+2026,"Schmidt, Clarke",Yankees,Forearm; Biceps,2,1,1,182,60-Day IL; 15-Day IL
+2026,"Weathers, Ryan",Yankees,Arm,1,0,1,36,15-Day IL
+2026,"Verlander, Justin",Tigers,Hip,1,1,0,175,15-Day IL -> 60-Day IL
+2026,"Flaherty, Jack",Tigers,Ankle; Arm,2,0,2,84,15-Day IL; 15-Day IL
+2026,"Skubal, Tarik",Tigers,Elbow,1,0,1,43,15-Day IL
+2026,"Olson, Reese",Tigers,Shoulder,1,1,0,187,60-Day IL
+2026,"Jobe, Jackson",Tigers,Elbow Tommy John,1,1,0,135,60-Day IL
+2026,"Melton, Troy",Tigers,Arm; Arm,2,1,1,67,60-Day IL; 15-Day IL
+2026,"Madden, Ty",Tigers,Arm,1,0,1,16,15-Day IL
+2026,"Gipson-Long, Sawyer",Tigers,Oblique,1,0,1,12,15-Day IL
+2026,"López, Pablo",Twins,Elbow Tommy John,1,1,0,187,60-Day IL
+2026,"Ryan, Joe",Twins,Glute,1,0,1,34,15-Day IL
+2026,"Ober, Bailey",Twins,Elbow,1,0,1,39,15-Day IL
+2026,"Festa, David",Twins,Shoulder / Unspecified,1,1,0,187,15-Day IL -> 60-Day IL
+2026,"Abel, Mick",Twins,Elbow,1,1,0,161,15-Day IL -> 60-Day IL
+2026,"Prielipp, Connor",Twins,Finger,1,0,1,18,15-Day IL
+2026,"Bradley, Taj",Twins,Pectoral,1,0,1,17,15-Day IL
+2026,"Javier, Cristian",Astros,Shoulder; Groin,2,1,1,90,15-Day IL -> 60-Day IL; 15-Day IL
+2026,"McCullers, Lance",Astros,Shoulder,1,0,1,62,15-Day IL
+2026,"Brown, Hunter",Astros,Shoulder,1,1,0,75,15-Day IL -> 60-Day IL
+2026,"Walter, Brandon",Astros,Elbow,1,1,0,187,60-Day IL
+2026,"Wesneski, Hayden",Astros,Elbow Tommy John,1,1,0,126,15-Day IL -> 60-Day IL
+2026,"Blanco, Ronel",Astros,Elbow Tommy John,1,1,0,116,15-Day IL -> 60-Day IL
+2026,"Burrows, Michael",Astros,Elbow,1,1,0,83,15-Day IL -> 60-Day IL
+2026,"Bolton, Cody",Astros,Back,1,0,1,17,15-Day IL
+2026,"Steele, Justin",Cubs,Elbow,1,1,0,187,60-Day IL
+2026,"Boyd, Matthew",Cubs,Biceps; Knee,2,0,2,71,15-Day IL; 15-Day IL
+2026,"Cabrera, Edward",Cubs,Finger; Hamstring; Finger,3,0,3,94,15-Day IL; 15-Day IL; 15-Day IL
+2026,"Horton, Cade",Cubs,Forearm,1,1,0,177,15-Day IL -> 60-Day IL
+2026,"Wicks, Jordan",Cubs,Elbow,1,0,1,52,15-Day IL
+2026,"Strider, Spencer",Braves,Oblique; Elbow,2,1,1,146,15-Day IL; 15-Day IL -> 60-Day IL
+2026,"Wentz, Joey",Braves,Knee ACL,1,1,0,187,60-Day IL
+2026,"Schwellenbach, Spencer",Braves,Elbow,1,1,0,187,60-Day IL
+2026,"Smith-Shawver, AJ",Braves,Elbow Tommy John,1,1,0,126,15-Day IL -> 60-Day IL
+2026,"Pérez, Martín",Braves,Arm; Back,2,0,2,23,15-Day IL; 15-Day IL
+2026,"Waldrep, Hurston",Braves,Elbow; Elbow Tommy John,2,2,0,83,15-Day IL -> 60-Day IL; 60-Day IL
+2026,"Elder, Bryce",Braves,Knee,1,0,1,22,15-Day IL
+2026,"Woodruff, Brandon",Brewers,Shoulder; Shoulder,2,1,1,137,15-Day IL; 15-Day IL -> 60-Day IL
+2026,"Priester, Quinn",Brewers,Arm,1,1,0,187,15-Day IL -> 60-Day IL
+2026,"Henderson, Logan",Brewers,Back,1,0,1,47,15-Day IL
+2026,"Harrison, Kyle",Brewers,Arm,1,0,1,28,15-Day IL
+2026,"Severino, Luis",Athletics,Shoulder,1,1,0,121,15-Day IL -> 60-Day IL
+2026,"Springs, Jeffrey",Athletics,Hip,1,0,1,19,15-Day IL
+2026,"Hoglund, Gunnar",Athletics,Knee,1,1,0,187,15-Day IL -> 60-Day IL
+2026,"Ginn, J.T.",Athletics,Finger; Elbow,2,1,1,43,15-Day IL; 15-Day IL -> 60-Day IL
+2026,"Jump, Gage",Athletics,Shoulder,1,0,1,15,15-Day IL
+2026,"Kikuchi, Yusei",Angels,Shoulder,1,1,0,115,15-Day IL -> 60-Day IL
+2026,"Kochanowicz, Jack",Angels,Elbow,1,1,0,113,15-Day IL -> 60-Day IL
+2026,"Manoah, Alek",Angels,Finger,1,0,1,42,15-Day IL
+2026,"Rodriguez, Grayson",Angels,Shoulder; Back,2,0,2,78,15-Day IL; 15-Day IL
+2026,"Johnson, Ryan",Angels,Illness,1,0,1,40,15-Day IL
+2026,"Klassen, George",Angels,Back,1,0,1,32,15-Day IL
+2026,"Bassitt, Chris",Orioles,Back,1,1,0,70,15-Day IL -> 60-Day IL
+2026,"Eflin, Zach",Orioles,Elbow,1,1,0,180,15-Day IL -> 60-Day IL
+2026,"Kremer, Dean",Orioles,Quad,1,1,0,72,15-Day IL -> 60-Day IL
+2026,"Rogers, Trevor",Orioles,Illness,1,0,1,16,15-Day IL
+2026,"Bradish, Kyle",Orioles,Abdominal,1,1,0,15,15-Day IL -> 60-Day IL
+2026,"Povich, Cade",Orioles,Elbow,1,0,1,50,15-Day IL
+2026,"Quintana, Jose",Rockies,Hamstring; Elbow,2,1,1,133,15-Day IL; 15-Day IL -> 60-Day IL
+2026,"Freeland, Kyle",Rockies,Shoulder; Neck,2,0,2,46,15-Day IL; 15-Day IL
+2026,"Brown, McCade",Rockies,Shoulder,1,1,0,187,15-Day IL -> 60-Day IL
+2026,"Ohl, Pierson",Rockies,Elbow Tommy John,1,1,0,187,60-Day IL
+2026,"Dollander, Chase",Rockies,Elbow,1,1,0,136,15-Day IL -> 60-Day IL
+2026,"Feltner, Ryan",Rockies,Elbow,1,0,1,36,15-Day IL
+2026,"Sugano, Tomoyuki",Rockies,Back,1,0,1,17,15-Day IL
+2026,"Bubic, Kris",Royals,Elbow,1,1,0,121,15-Day IL -> 60-Day IL
+2026,"Ragans, Cole",Royals,Elbow,1,1,0,144,15-Day IL -> 60-Day IL
+2026,"Lugo, Seth",Royals,Concussion,1,0,1,8,7-Day IL
+2026,"McArthur, James",Royals,Elbow,1,1,0,187,15-Day IL -> 60-Day IL
+2026,"Marsh, Alec",Royals,Shoulder,1,1,0,187,60-Day IL
+2026,"Kolek, Stephen",Royals,Oblique; Arm,2,1,1,112,15-Day IL; 15-Day IL -> 60-Day IL
+2026,"Avila, Luinder",Royals,Arm,1,1,0,58,15-Day IL -> 60-Day IL
+2026,"Gonsolin, Tony",Royals,Elbow; Illness,2,0,2,44,15-Day IL; 15-Day IL
+2026,"Greene, Hunter",Reds,Elbow; Elbow,2,2,0,160,60-Day IL; 15-Day IL -> 60-Day IL
+2026,"Lodolo, Nick",Reds,Finger; Finger,2,0,2,75,15-Day IL; 15-Day IL
+2026,"Williamson, Brandon",Reds,Shoulder,1,1,0,124,15-Day IL -> 60-Day IL
+2026,"Lowder, Rhett",Reds,Shoulder,1,0,1,28,15-Day IL
+2026,"Burns, Chase",Reds,Groin,1,0,1,9,15-Day IL
+2026,"Holmes, Clay",Mets,Leg,1,1,0,84,15-Day IL -> 60-Day IL
+2026,"Megill, Tylor",Mets,Elbow Tommy John,1,1,0,187,60-Day IL
+2026,"Hagenman, Justin",Mets,Ribs,1,1,0,161,60-Day IL
+2026,"Scott, Christian",Mets,Hip; Knee,2,0,2,23,15-Day IL; 15-Day IL
+2026,"Stock, Robert",Mets,Finger,1,0,1,15,15-Day IL
+2026,"Wheeler, Zack",Phillies,Illness,1,0,1,31,15-Day IL
+2026,"Luzardo, Jesús",Phillies,Shoulder,1,0,1,16,15-Day IL
+2026,"Eovaldi, Nathan",Rangers,Elbow,1,0,1,36,15-Day IL
+2026,"Montgomery, Jordan",Rangers,Elbow Tommy John,1,1,0,135,60-Day IL
+2026,"Bradford, Cody",Rangers,Elbow,1,1,0,133,15-Day IL -> 60-Day IL
+2026,"Leiter, Jack",Rangers,Ankle,1,1,0,101,15-Day IL -> 60-Day IL
+2026,"Quantrill, Cal",Rangers,Back,1,1,0,8,15-Day IL -> 60-Day IL
+2026,"Webb, Logan",Giants,Knee; Finger,2,0,2,36,15-Day IL; 15-Day IL
+2026,"Mahle, Tyler",Giants,Hamstring,1,0,1,28,15-Day IL
+2026,"Birdsong, Hayden",Giants,Elbow Tommy John,1,1,0,187,60-Day IL
+2026,"McDonald, Trevor",Giants,Elbow,1,1,0,69,15-Day IL -> 60-Day IL
+2026,"Whisenhunt, Carson",Giants,Elbow,1,1,0,34,15-Day IL -> 60-Day IL
+2026,"Keller, Mitch",Pirates,Shoulder,1,1,0,57,60-Day IL
+2026,"Jones, Jared",Pirates,Elbow Tommy John,1,1,0,65,60-Day IL
+2026,"Ashcraft, Braxton",Pirates,Arm,1,0,1,21,15-Day IL
+2026,"Pepiot, Ryan",Rays,Hip,1,1,0,187,15-Day IL -> 60-Day IL
+2026,"McClanahan, Shane",Rays,Back; Arm,2,0,2,41,15-Day IL; 15-Day IL
+2026,"Jax, Griffin",Rays,Elbow,1,0,1,31,15-Day IL
+2026,"Scholtens, Jesse",Rays,Wrist,1,0,1,58,15-Day IL
+2026,"Boyle, Joe",Rays,Elbow,1,0,1,39,15-Day IL
+2026,"Gray, Josiah",Nationals,Elbow,1,1,0,176,60-Day IL
+2026,"Irvin, Jake",Nationals,Shoulder,1,1,0,67,15-Day IL -> 60-Day IL
+2026,"Herz, DJ",Nationals,Elbow Tommy John,1,1,0,180,60-Day IL
+2026,"Lord, Brad",Nationals,Oblique,1,0,1,30,15-Day IL
+2026,"Bush, Ky",White Sox,Elbow Tommy John,1,1,0,187,60-Day IL
+2026,"Thorpe, Drew",White Sox,Elbow Tommy John,1,1,0,175,15-Day IL -> 60-Day IL
+2026,"Castillo, Luis",White Sox,Shoulder,1,0,1,5,15-Day IL
+2026,"Schultz, Noah",White Sox,Knee,1,0,1,37,15-Day IL
+2026,"Cannon, Jonathan",White Sox,Hip,1,0,1,23,15-Day IL
+2026,"Martin, Davis",White Sox,Finger,1,0,1,20,15-Day IL
+2026,"Mazur, Adam",Marlins,Elbow Tommy John,1,1,0,187,60-Day IL
+2026,"Snelling, Robby",Marlins,Elbow,1,1,0,138,60-Day IL
+2026,"Meyer, Max",Marlins,Neck,1,0,1,72,15-Day IL
+2026,"Junk, Janson",Marlins,Shin,1,0,1,42,15-Day IL
+2026,"Pérez, Eury",Marlins,Thigh,1,0,1,27,15-Day IL
+2026,"Evans, Logan",Mariners,Elbow,1,1,0,187,60-Day IL
+2026,"Miller, Bryce",Mariners,Oblique,1,0,1,49,15-Day IL
+2026,"Hancock, Emerson",Mariners,Groin,1,0,1,30,15-Day IL
+2026,"Pallante, Andre",Cardinals,Elbow,1,0,1,17,15-Day IL
